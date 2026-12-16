@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>半月复盘 | 2026-12-01 ~ 2026-12-15</title>
+<style>
+:root {
+  --bg: #0a0e1a;
+  --card: #0d1f35;
+  --card2: #0a1929;
+  --text: #e6edf7;
+  --text2: #8892b0;
+  --accent: #00d4ff;
+  --highlight: #e94560;
+  --success: #4ecca3;
+  --warning: #ffc107;
+  --danger: #ff4757;
+  --border: #1a2d4a;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+  line-height:1.6;
+}
+.container { max-width:1200px; margin:0 auto; padding:20px; }
+header {
+  text-align:center; padding:30px 0; border-bottom:2px solid var(--accent); margin-bottom:30px;
+}
+header h1 { font-size:2em; color:var(--accent); letter-spacing:2px; margin-bottom:8px; }
+header .subtitle { color:var(--text2); font-size:0.95em; }
+header .date-badge {
+  display:inline-block; background:var(--card); border:1px solid var(--accent);
+  padding:6px 16px; border-radius:20px; margin-top:12px; font-size:0.9em; color:var(--accent);
+}
+
+.section { margin-bottom:35px; }
+.section-title {
+  font-size:1.25em; color:var(--accent); margin-bottom:16px;
+  display:flex; align-items:center; gap:12px; padding-bottom:10px;
+  border-bottom:1px solid var(--border);
+}
+.section-title .num {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:28px; height:28px; border-radius:50%; background:var(--highlight);
+  color:#fff; font-size:0.8em; font-weight:bold;
+}
+
+.quote-box {
+  background:var(--card); border-left:4px solid var(--accent); padding:14px 18px;
+  margin:10px 0; border-radius:0 8px 8px 0;
+}
+.quote-text { font-size:1em; font-style:italic; color:var(--text); margin-bottom:6px; }
+.quote-source { font-size:0.85em; color:var(--accent); font-weight:bold; }
+.quote-context { font-size:0.78em; color:var(--text2); margin-top:4px; }
+
+.insight-box {
+  background:var(--card2); border:1px solid var(--border); border-radius:8px;
+  padding:12px 16px; margin:10px 0;
+}
+.insight-box .label {
+  display:inline-block; background:var(--highlight); color:#fff;
+  padding:2px 8px; border-radius:4px; font-size:0.72em; margin-bottom:6px;
+}
+.insight-box .content { color:var(--text); font-size:0.92em; }
+
+.data-table { width:100%; border-collapse:collapse; margin:12px 0; font-size:0.85em; }
+.data-table th {
+  background:#0a1628; color:var(--accent); border-bottom:2px solid var(--accent);
+  padding:8px 10px; text-align:left; font-weight:600;
+}
+.data-table td { padding:8px 10px; border-bottom:1px solid var(--border); }
+.data-table tr:nth-child(even) { background:var(--card2); }
+
+.tag {
+  display:inline-block; padding:2px 6px; border-radius:4px; font-size:0.7em; font-weight:bold;
+}
+.tag-verified { background:rgba(78,204,163,0.2); color:var(--success); border:1px solid var(--success); }
+.tag-falsified { background:rgba(255,71,87,0.2); color:var(--danger); border:1px solid var(--danger); }
+.tag-watching { background:rgba(255,193,7,0.2); color:var(--warning); border:1px solid var(--warning); }
+.tag-partial { background:rgba(0,212,255,0.15); color:var(--accent); border:1px solid var(--accent); }
+
+.causal-chain {
+  background:var(--card); border:1px solid var(--border); border-radius:8px;
+  padding:14px 18px; margin:12px 0;
+}
+.causal-chain .title { color:var(--accent); font-weight:bold; font-size:0.95em; margin-bottom:8px; }
+.causal-chain .chain { color:var(--text); font-size:0.9em; line-height:1.8; }
+.causal-chain .arrow { color:var(--highlight); font-weight:bold; }
+
+.footer {
+  text-align:center; padding:30px; border-top:1px solid var(--border);
+  color:var(--text2); font-size:0.85em; margin-top:40px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>半月复盘 | 2026-12-01 ~ 2026-12-15</h1>
+  <div class="subtitle">Agentic Market Daily · 半月深度复盘 · 分子验证月：鹰派分母与融资链裂痕下的盈利定价</div>
+  <div class="date-badge">2026-12-16 | Wednesday | Asia/Shanghai 08:20</div>
+</header>
+
+<!-- 一、因果链验证/证伪 -->
+<div class="section">
+  <div class="section-title"><span class="num">1</span> 因果链验证/证伪</div>
+
+  <div class="insight-box">
+    <span class="label">因果链1 <span class="tag tag-partial">部分验证 · 方向兑现节奏被宏观劫持</span></span>
+    <div class="content">
+      <strong>上期假设1（11/30复盘）：</strong>出口管制立法化 → 算力链内部结构性再分配（ASIC/存储/租赁替代GPU直销）。证伪条件：12/10 Lutnick作证无新增恶化且措施未入国防拨款；AVGO财报AI收入低于$115B路径；其他CSP未效仿租赁；ANT未恢复$83上方。<br>
+      <strong>验证部分：</strong>①AVGO FQ4（12/9盘后）AI收入+245%至$22.3B、FY27 AI收入指引上调至$125B（前值$115B）——ASIC/定制算力路径大幅超越验证阈值；②中国BAT将2027年NVIDIA采购预算转向国产供应商（TechNode 12/3）——"GPU直销被替代"在中国维度兑现；③ANT站稳$110上方（12/11盘后$121.64），流通盘锚修复。<br>
+      <strong>未兑现部分：</strong>国会三项芯片措施未随国防拨款落地，12月政策主线从出口管制切换为货币政策（FOMC+CPI成为真正的杀伤源）；NVDA半月-17.6%的定价主因已不是管制预期，而是10-Q内控重大缺陷（12/7）+鹰派FOMC——管制因子让位于治理因子与利率因子。<br>
+      <em>来源：AVGO FQ4 Earnings 12/9, TechNode 12/3, Yahoo Finance, 市场数据</em>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">因果链2 <span class="tag tag-falsified">证伪</span></span>
+    <div class="content">
+      <strong>上期假设2（11/30复盘）：</strong>12/9 FOMC = 鹰派顶点 → 12月中下旬高beta修复窗口。证伪条件：点阵图上移或2027降息预期消失；10Y突破5.3%；CPI反弹。<br>
+      <strong>实际结果：三项证伪条件全部触发。</strong>①12/9 FOMC加息25bp至4.00-4.25%，点阵图显示2027年至少再加息两次——鹰派未达顶点而是开启新加息周期定价；②11月核心CPI y/y 2.9%黏性（bls.gov 12/10），headline -0.1% m/m但core +0.2%；③10Y 12/10升破5%，12/1-12/8持续>5%。④高beta未修复：12/10标普-2.9%（11/20以来最差，蒸发~$1.5T）、道指-1600点、芯片-4%~-9%；OKLO自12/4起累计-25%+。<br>
+      <strong>修正：</strong>"鹰派顶点"推迟至2027年加息路径被数据或政治压力打断之时（Ackman/Sløk的鸽派异议为少数派）；分母压力是12月定价的第一变量，任何分子利好（AVGO财报）只能带来结构性而非板块级修复。<br>
+      <em>来源：federalreserve.gov 12/9, bls.gov 12/10, CME FedWatch, Investopedia 12/14, 市场数据</em>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">因果链3 <span class="tag tag-verified">验证</span></span>
+    <div class="content">
+      <strong>此前预测（12/5晨报）：</strong>OpenAI收入miss（WSJ 12/4：年化$50B低于内部目标20%）→ AI板块从"叙事驱动"进入"业绩验证"阶段 → 纯叙事标的（OKLO/PLTR高估值段）首当其冲，基本面独立标的（MU/ASML/SNOW）获溢价。<br>
+      <strong>实际结果：半月内三次压力测试精确兑现该框架。</strong>①12/7 NVDA 10-Q延迟披露内控重大缺陷→板块无差别抛售（17/21下跌，芯片均值-9%，NVDA -13.12%）；②12/10 CPI黏性日全板块-2.9%仅AVGO收涨（+1.99%）；③OKLO半月-11.7%为能源组最差。"减持纯叙事、持有独立基本面"自12/5起持续有效。<br>
+      <em>来源：WSJ 12/4, Reuters交叉确认, 市场数据</em>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">因果链4 <span class="tag tag-verified">验证（含分化细节）</span></span>
+    <div class="content">
+      <strong>此前预测（12/8晨报）：</strong>NVDA内控事件为"治理信号而非需求信号"，错杀标的（AMD/TSM/CEG）修复窗口在AVGO/MU财报验证之后。<br>
+      <strong>实际结果：12/11 AVGO FQ4（营收$35.4B大超预期、AI指引上调、股息提升）点燃全面反弹——21只中19只收涨（AVGO +8.72%/MU +6.62%/ASML +5.30%领涨）。分化细节：</strong>"已验证者修复、悬置者续跌"——NVDA因12/18补充披露悬置半月-17.6%（YTD -22%，2022年来最差年度），验证Premium成为新的定价内核：市场不是不相信AI芯片需求，而是要逐家公司验证。<br>
+      <em>来源：AVGO FQ4 Earnings, Nasdaq, Yahoo Finance, 市场数据</em>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">因果链5 <span class="tag tag-watching">待观察（裁决点不变）</span></span>
+    <div class="content">
+      <strong>上期焦点：</strong>存储超级周期基本面与股价背离。裁决点：MU FQ1财报。<br>
+      <strong>本期进展：</strong>基本面证据继续累积——DDR5 16Gb现货$60.69/颗（YoY +484%），三大厂2026年产能全部售罄，Samsung/Micron服务器内存本季度涨价最高70%，MU 12/9恢复$35.2B回购（当日+11.11%），UBS会议（12/1）称"2027年大部分供应已签约"。股价端MU半月+14.3%为21只最佳——背离开始收敛。<strong>裁决点维持：12/17 MU FQ1（期权隐含±14.3%）——HBM4良率+2027指引为两要素。</strong><br>
+      <em>来源：DRAMeXchange 12/5, Counterpoint, UBS 12/1, 公司公告, 市场数据</em>
+    </div>
+  </div>
+</div>
+
+<!-- 二、修正后的核心投资判断 -->
+<div class="section">
+  <div class="section-title"><span class="num">2</span> 修正后的核心投资判断</div>
+
+  <div class="insight-box">
+    <span class="label">核心判断</span>
+    <div class="content">
+      12月进入<strong>"分子验证月"</strong>：鹰派FOMC（2027≥2次加息）+黏性CPI把分母定价权交给Warsh，分子端成为组合唯一可控变量——AVGO已验证（FY27 AI指引$125B），MU（12/17）与NVDA（12/18）接力裁决。<strong>此前"AAPL/META/QCOM/PLTR=真防御"框架本月证伪——分母冲击不分真伪防御（AAPL -7.0%/QCOM -17.0%/MSFT -13.0%），唯一有效的分类是"已验证盈利"vs"未验证叙事"。</strong>下半月（12/16-12/31）按验证强度排序持仓：AVGO/MU（已验证）→ TSM/ASML（垄断待验证）→ NVDA（12/18披露后定级）；OKLO类无盈利叙事在融资链压力测试结束前清零。
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">修正1：政策因子降级、宏观因子升级——"三因子"权重重排</span>
+    <div class="content">
+      上期"三因子定价时代"（基本面×利率×政治）中政治风险锚居首的判断本月修正：<strong>12月实际杀伤链为"货币政策（FOMC+CPI）＞公司治理（NVDA内控）＞出口管制（静默）"。</strong>国会三项芯片措施未入国防拨款，Huang完成走私案听证（12/8-12/10，$160M+）后政策面进入静默窗；而Warsh鹰派点阵图+美元21个月新高成为全板块估值压缩的共同分母。出口管制从"月度定价事件"降级为"季度背景变量"，1月年度许可制细化为下一观察点。
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">修正2：AI融资链成为新增第四因子——Nscale事件为压力测试起点</span>
+    <div class="content">
+      上半月"分子vs分母"框架不足以覆盖12/10暴露的新风险层：<strong>Nscale因融资问题暂停Anthropic数据中心→SPV/私募信贷融资链担忧扩散</strong>。UOB Kay Hian测算：美国AI巨头capex/经营现金流≈90%，中国CSP仅≈60%——融资链风险下中国云资产相对安全性凸显（BABA 12/10跑赢）。修正：将"融资链完整性"列为第四因子，触发器为"第二个Nscale级暂停事件"或"私募信贷利差走阔50bp+"，一旦触发全面降杠杆。<strong>对冲含义：现金流巨头（GOOGL/MSFT/ORCL链）与已验证硬件相对受益，高杠杆IDC与无盈利能源（OKLO/CRWV/NBIS类）二次承压。</strong>
+    </div>
+  </div>
+</div>
+
+<!-- 三、新因果链假设 -->
+<div class="section">
+  <div class="section-title"><span class="num">3</span> 新因果链假设</div>
+
+  <div class="causal-chain">
+    <div class="title">假设1：MU+NVDA双验证 → "盈利验证溢价"从AVGO单点扩散或分子证伪双杀 <span class="tag tag-watching">待验证</span></div>
+    <div class="chain">
+      12/17 MU FQ1（HBM4良率+2027指引确认）+ 12/18 NVDA补充披露（Blackwell订单增速>30%+内控整改）双双通过<span class="arrow">→</span>"业绩验证溢价"从AVGO单点扩散至算力链（TSM/ASML/AMD跟涨）+ 12/21纳指100调仓（ANT纳入~$127亿被动盘）+ 年末再配置资金流<span class="arrow">→</span>12月下旬修复窗口开启，NVDA治理折价修复弹性最大<br><br>
+      <strong>证伪条件：</strong>MU指引低于$61.5B区间或HBM位元出货环比转弱；NVDA订单增速<30%或披露财务重述；10Y突破5%；任一触发即转入假设2的防御情景——分子证伪与鹰派分母共振，板块二次探底。
+    </div>
+  </div>
+
+  <div class="causal-chain">
+    <div class="title">假设2：AI融资链压力测试 → 高杠杆生态重定价、现金流资产获相对溢价 <span class="tag tag-watching">待验证</span></div>
+    <div class="chain">
+      Nscale暂停Anthropic数据中心为标志性事件<span class="arrow">→</span>若出现第二个Nscale级暂停或私募信贷利差走阔50bp+<span class="arrow">→</span>SPV/数据中心私募信贷模式重定价<span class="arrow">→</span>高杠杆IDC（CRWV/NBIS类）与无盈利能源（OKLO）二次承压；自有现金流巨头（GOOGL/MSFT/ORCL链）与已验证硬件（AVGO/MU）获避险溢价；中国CSP（capex/现金流60%）相对受益<br><br>
+      <strong>证伪条件：</strong>Nscale事件 isolated解决（Anthropic/Nscale和解或融资重启）；Ives $1.5T Big Tech capex指引被12月CSP财报确认；数据中心私募信贷利差稳定——则融资链担忧降级为一次性事件，高beta修复弹性恢复（OKLO/AMD弹性最大）。
+    </div>
+  </div>
+</div>
+
+<!-- 四、标的跟踪 -->
+<div class="section">
+  <div class="section-title"><span class="num">4</span> 标的跟踪（11/27收盘 → 12/14收盘，最后可用完整数据）</div>
+
+  <table class="data-table">
+    <tr><th>标的</th><th>11/27收盘</th><th>12/14收盘</th><th>半月涨跌</th><th>跟踪备注</th></tr>
+    <tr><td>MU</td><td>646.92</td><td>739.65</td><td style="color:var(--success)">+14.3%</td><td>21只最佳·存储超级周期+12/9恢复$35.2B回购；12/17 FQ1为裁决点</td></tr>
+    <tr><td>AVGO</td><td>311.74</td><td>348.12</td><td style="color:var(--success)">+11.7%</td><td>FQ4 AI收入+245%/FY27指引$125B——"验证溢价"第一标的</td></tr>
+    <tr><td>META</td><td>627.62</td><td>659.14</td><td style="color:var(--success)">+5.0%</td><td>盈利确定性锚·12/11反弹日+5.85%应用层独秀</td></tr>
+    <tr><td>PLTR</td><td>171.81</td><td>179.00</td><td style="color:var(--success)">+4.2%</td><td>相对强度极佳·政府/企业双现金流验证</td></tr>
+    <tr><td>SNOW</td><td>276.06</td><td>278.10</td><td style="color:var(--success)">+0.7%</td><td>数据基础设施避险属性·12/14逆势+4.94%</td></tr>
+    <tr><td>CCJ</td><td>63.97</td><td>63.57</td><td style="color:var(--danger)">-0.6%</td><td>铀价$94/lb支撑·防御属性验证</td></tr>
+    <tr><td>CEG</td><td>238.10</td><td>235.70</td><td style="color:var(--danger)">-1.0%</td><td>Texas PUCT 12/10核准ERCOT核电-数据中心互连·12/14逆势+4.32%</td></tr>
+    <tr><td>ASML</td><td>1,320.29</td><td>1,271.57</td><td style="color:var(--danger)">-3.7%</td><td>EUV垄断逻辑未变·错杀修复候选</td></tr>
+    <tr><td>AMD</td><td>421.91</td><td>408.50</td><td style="color:var(--danger)">-3.2%</td><td>Helios/MI450/OpenAI 6GW订单·MI355X出货数据为验证点</td></tr>
+    <tr><td>GOOGL</td><td>274.16</td><td>266.59</td><td style="color:var(--danger)">-2.8%</td><td>Gemini 4 Argon提价+ANT基石配售·12/14全场最抗跌（-0.84%）</td></tr>
+    <tr><td>BABA</td><td>89.64</td><td>85.35</td><td style="color:var(--danger)">-4.8%</td><td>蚂蚁账单翻倍RMB16.3B+云AI三位数增长·左侧观察</td></tr>
+    <tr><td>AAPL</td><td>357.78</td><td>332.67</td><td style="color:var(--danger)">-7.0%</td><td>"真防御"证伪·DRAM涨价向终端传导已砍单</td></tr>
+    <tr><td>TSM</td><td>352.33</td><td>323.20</td><td style="color:var(--danger)">-8.3%</td><td>先进制程垄断未变·管制+砍单传导错杀</td></tr>
+    <tr><td>AMAT</td><td>322.03</td><td>297.27</td><td style="color:var(--danger)">-7.7%</td><td>HBM/先进封装设备周期向上·回调加仓逻辑</td></tr>
+    <tr><td>LRCX</td><td>192.36</td><td>174.49</td><td style="color:var(--danger)">-9.3%</td><td>存储设备复苏逻辑不变·短线弱于AMAT</td></tr>
+    <tr><td>TSLA</td><td>399.21</td><td>362.57</td><td style="color:var(--danger)">-9.2%</td><td>SpaceX合并破裂外溢·12/14逆势+3.84%资金抱团独立叙事</td></tr>
+    <tr><td>INTC</td><td>57.85</td><td>51.86</td><td style="color:var(--danger)">-10.4%</td><td>高β跟跌·18A叙事无新证据</td></tr>
+    <tr><td>OKLO</td><td>20.82</td><td>18.39</td><td style="color:var(--danger)">-11.7%</td><td>纯叙事首当其冲·融资链敏感·$15以下再评估</td></tr>
+    <tr><td>MSFT</td><td>491.94</td><td>428.19</td><td style="color:var(--danger)">-13.0%</td><td>OpenAI收入miss最大间接敞口·Azure增速待财报</td></tr>
+    <tr><td>QCOM</td><td>178.66</td><td>148.35</td><td style="color:var(--danger)">-17.0%</td><td>端侧失血+轮动出清双重挤压·端侧兑现慢于数据中心</td></tr>
+    <tr><td>NVDA</td><td>150.07</td><td>123.62</td><td style="color:var(--danger)">-17.6%</td><td>10-Q内控重大缺陷+走私案听证·12/18补充披露前维持BUY不加杠杆</td></tr>
+  </table>
+
+  <div class="insight-box">
+    <span class="label">板块归因</span>
+    <div class="content">
+      5涨16跌，整体均值<strong style="color:var(--danger)">-4.3%</strong>。芯片层（10只）均值<strong style="color:var(--danger)">-5.1%</strong>｜应用层（7只）均值<strong style="color:var(--danger)">-2.5%</strong>｜能源/其他（4只）均值<strong style="color:var(--danger)">-5.6%</strong>。最佳MU +14.3%，最差NVDA -17.6%。本期核心教训：<strong>"真防御/伪防御"分类在分母冲击下失效（AAPL/QCOM/MSFT均双位数下跌），唯一有效分类是"盈利已验证（MU/AVGO）vs 待验证（NVDA/AMD）vs 无盈利叙事（OKLO）"——资金正在AI内部从"叙事"向"现金流"迁移，而非撤离AI。</strong>
+    </div>
+  </div>
+</div>
+
+<!-- 五、精炼版14板块 -->
+<div class="section">
+  <div class="section-title"><span class="num">5</span> 精炼版14板块（每板块1-2条核心结论）</div>
+
+  <div class="insight-box">
+    <span class="label">S1 核心标的</span>
+    <div class="content">5涨16跌均值-4.3%。MU/AVGO验证双雄领涨，NVDA/QCOM/MSFT领跌。12/17-12/18双财报为方向选择节点，此前持股不追高、逢波动按验证强度加仓。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S2 宏观流动性</span>
+    <div class="content">12/9 FOMC加息25bp至4.00-4.25%（Warsh），点阵图2027≥2次加息——"鹰派顶点"假设证伪；11月core CPI 2.9%黏性确认鹰派路径。10Y自>5%回落至4.86%，但美元21个月新高=分母压力未解除。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S3 投资人及权威论点</span>
+    <div class="content">Ackman（12/8）"Warsh转鸽则年末牛市" vs Warsh（12/9）"will deliver price stability"——12/10市场用-2.9%投票给Warsh；Sløk同场反对加息（PCE 3.8%≠加息理由）。Morgan Stanley（12/7）：内控缺陷动摇NVDA"治理溢价"根基——35x P/S的定价内核被重审。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S4 AI模型与独角兽</span>
+    <div class="content">OpenAI年化收入$50B低于目标20%（WSJ 12/4）vs GPT-6.3 Astra距6.2仅24天发布——商业化质疑与军备竞赛并存。Gemini 4 Argon API 12/1提价100%（$4/$20）测试需求弹性；ANT站稳$110+，12/21纳入纳指100（~$127亿被动盘，JPMorgan），12/15锁定期解禁为最大供给事件。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S5 芯片三雄</span>
+    <div class="content">AMD：Helios机架+MI450+MI500"4年2000x"路线图+OpenAI 6GW订单（Advancing AI 12/1-5），平台化升维确立。NVDA：10-Q延迟+内控重大缺陷（12/7，-13.12%）+Megaspeed走私案听证（12/8-12/10，$160M+），12/18补充披露为生死节点。INTC：高β跟跌-10.4%，18A无新证。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S6 中国云厂商</span>
+    <div class="content">BAT将2027年NVIDIA采购预算转向国产（TechNode 12/3）——对华敞口永久压缩前兆。蚂蚁年账单近翻倍至RMB16.3B+阿里云AI三位数增长+百度AI云翻倍vs广告-22%；中国CSP 2027 capex破万亿，capex/现金流60% vs 美国90%（UOB）=融资链风险下相对安全。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S7 AI Agent应用</span>
+    <div class="content">Cognition $78B融资$3B（12/4，18个月7倍）vs OpenAI收入miss——一级二级剪刀差极值化。Nscale事件后，高估值Agent概念进入"利率+融资链"双考试；估值收敛路径：一级回落或二级为Agent收入付溢价（财报验证）。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S8 Agent生态标准化</span>
+    <div class="content">vLLM v0.35.0 Rust frontend原生覆盖Anthropic Messages API——协议层"事实标准"之争从"谁的协议"转向"谁的API形态成为默认"；云分发平台（Azure/GCP）始终为收租方，MSFT/GOOGL双主导格局延续。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S9 开源社区</span>
+    <div class="content">vLLM KV Offload集群12/1单日四合并（布局标准化）——长上下文推理成本曲线继续下移，CPU大内存配置利好EPYC/DRAM含量；SGLang NVENC视频加速扩展至Wan2.1/MiniMax-H3。开源合并节奏与股价波动彻底脱钩（11/25暴跌日18+合并、12/1大涨日20+合并）。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S10 ToC硬件</span>
+    <div class="content">端侧慢变量继续跑输：QCOM -17.0%半月最差之一，DRAM涨价向终端传导（Apple已砍单）压制硬件链Q1毛利率。数据中心叙事dominance未变，端侧=2027渗透期权。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S11 全球交易</span>
+    <div class="content">油价美伊脉冲（12/1 +4.7%，Brent $91）后回落；DDR5现货+484% YoY为商品侧最硬信号；美元21个月新高+黄金-1.6%（12/14）；铜月跌15.8%与算力叙事背离，2026H1待收敛。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S12 政策地缘</span>
+    <div class="content">政策主线从出口管制切换为货币政策——FOMC+CPI为12月真实杀伤源（bls.gov/federalreserve.gov官方源）。Texas PUCT 12/10核准ERCOT核电-数据中心互连协议=电力稀缺性制度化定价（CEG/OKLO订单转化周期缩短）。对华立法年度许可制细化为1月观察点；BIS年度出口许可复审窗口12月中下旬。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S13 Gen Z行为</span>
+    <div class="content">12月假期季数据真空期，无≤14天合规新调研（按规则不填充）；1月上旬假期消费数据密集发布为下一窗口——订阅疲劳（Deloitte：8.2→6.1）与GOOGL用量计价提价形成范式对照。</div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">S14 个性化推荐</span>
+    <div class="content">五大触发信号：①MU 12/17 FQ1 HBM4良率+2027指引确认→存储情绪修复加仓；②NVDA 12/18订单增速>30%+内控整改→治理折价修复（弹性最大）；③1月core CPI环比≤0.1%→Ackman情景B启动、高beta修复；④第二个Nscale级暂停事件或私募信贷利差+50bp→全面降杠杆；⑤PUCT互连模式复制到其他州→逢回调加仓CEG。纪律：事件落地前不加杠杆、不追反弹、不按跌幅抄底按验证强度排序。
+    </div>
+  </div>
+</div>
+
+<!-- 六、大佬原声 -->
+<div class="section">
+  <div class="section-title"><span class="num">6</span> 大佬原声（半月最关键5条）</div>
+
+  <div class="quote-box">
+    <div class="quote-text">"will deliver price stability"（将确保物价稳定）——12/9 FOMC加息25bp至4.00-4.25%，点阵图显示多数委员预计2027年至少再加息两次。</div>
+    <div class="quote-source">Kevin Warsh — 美联储主席</div>
+    <div class="quote-context">2026-12-09 | FOMC议息声明后 | 鹰派定调是12/10科技重挫（标普-2.9%）的第一触发因子——因果链2被证伪的直接依据；与Ackman构成当前最大观点分歧</div>
+  </div>
+
+  <div class="quote-box">
+    <div class="quote-text">"部分美国AI芯片确实被转移到了中国，这违反了出口管制规定。"（"I did not compromise on national security..."）</div>
+    <div class="quote-source">Jensen Huang — NVIDIA CEO</div>
+    <div class="quote-context">2026-12-02 | 参议院战略竞争委员会闭门听证 | 从否认转向承认——治理风险从"声誉问题"升级为"合规事实"，直接定价为12/7内控缺陷披露（-13.12%）的前奏；12/8-12/10就Megaspeed走私案（$160M+）追加作证</div>
+  </div>
+
+  <div class="quote-box">
+    <div class="quote-text">"The funds will be buyers as Warsh gives the all-clear. Stocks are positioned for a bull run to finish 2026."</div>
+    <div class="quote-source">Bill Ackman — Pershing Square创始人</div>
+    <div class="quote-context">2026-12-08 | X/Twitter | 与Warsh 12/9鹰派表态直接对立；称2%通胀目标"误导"（应为3%），12月行动框架：在Warsh被数据证明错误之前按Warsh交易，Ackman观点作为1月Q4财报季情景B</div>
+  </div>
+
+  <div class="quote-box">
+    <div class="quote-text">"Big Tech will be spending capex next year in the $1.5 trillion range, and that is not changing because of the panic in the market."</div>
+    <div class="quote-source">Dan Ives — Yorkville Ives（Wedbush系）</div>
+    <div class="quote-context">2026-12-11综述引用 | Yahoo Finance AI trade评论 | 分子阵营旗手——与AVGO FQ4（AI收入+245%）、Oracle OCI+146%（12/14）互为印证：capex分子未变，分母扰动；假设2（融资链）的反向证据</div>
+  </div>
+
+  <div class="quote-box">
+    <div class="quote-text">"Oracle Q2云基础设施收入$10.0B（+146% YoY），本季度新签$42B合同（含Google、Meta），Abilene千兆瓦级AI数据中心提前完工。FY27收入指引>$90B，FY30目标$225B。"</div>
+    <div class="quote-source">Safra Catz & Larry Ellison — Oracle Q2 FY2027财报电话会</div>
+    <div class="quote-context">2026-12-14盘后 | RPO $638B（自$664B小幅回落）与负自由现金流为仅有的瑕疵，ORCL盘后+3.2%——算力需求的最强单点验证，NVDA/TSM/AVGO供应链直接受益</div>
+  </div>
+</div>
+
+<div class="footer">
+  Agentic Market Daily · 半月深度复盘 · 2026-12-01 ~ 2026-12-15<br>
+  数据来源: AVGO FQ4 Earnings, Oracle Q2 FY2027, federalreserve.gov, bls.gov, WSJ, TechNode, UBS, JPMorgan, UOB Kay Hian, DRAMeXchange, AP News, 市场数据<br>
+  免责声明: 本报告仅供研究参考，不构成投资建议<br>
+  <a href="https://glrocks.github.io/daily-report/" style="color:var(--accent)">https://glrocks.github.io/daily-report/</a>
+</div>
+
+</div>
+</body>
+</html>
