@@ -79,94 +79,109 @@ header .date-badge {
 .stock-card .stock-reason {
   font-size:0.78em; color:var(--text2); margin-top:6px; font-style:italic;
 }
-.rec-badge.buy { background:rgba(78,204,163,0.2); color:var(--success); border:1px solid var(--success); }
-.rec-badge.hold { background:rgba(255,193,7,0.2); color:var(--warning); border:1px solid var(--warning); }
-.rec-badge.spec { background:rgba(233,69,96,0.2); color:var(--highlight); border:1px solid var(--highlight); }
-.highlight-stock { border-color:var(--accent); box-shadow:0 0 12px rgba(0,212,255,0.15); }
+.rec-buy { background:var(--success); color:#000; }
+.rec-hold { background:var(--warning); color:#000; }
+.rec-sell { background:var(--danger); color:#fff; }
 
-/* Quote Box */
-.quote-box {
-  background:var(--card); border-left:4px solid var(--accent); padding:16px 20px;
-  margin:12px 0; border-radius:0 8px 8px 0;
-}
-.quote-text { font-size:1.05em; font-style:italic; color:var(--text); margin-bottom:8px; }
-.quote-source { font-size:0.85em; color:var(--accent); font-weight:bold; }
-.quote-context { font-size:0.8em; color:var(--text2); margin-top:4px; }
-.play-btn {
-  display:inline-flex; align-items:center; gap:6px;
-  background:rgba(0,212,255,0.15); border:1px solid var(--accent);
-  color:var(--accent); padding:4px 12px; border-radius:16px;
-  font-size:0.75em; margin-top:8px; cursor:pointer;
-}
-
-/* Insight Box */
+/* Insight & Causal Chain */
 .insight-box {
-  background:var(--card2); border:1px solid var(--border); border-radius:8px;
-  padding:14px 18px; margin:12px 0;
+  background:var(--card); border-left:4px solid var(--accent);
+  padding:16px 20px; margin-bottom:20px; border-radius:0 8px 8px 0;
 }
 .insight-box .label {
-  display:inline-block; background:var(--highlight); color:#fff;
-  padding:2px 10px; border-radius:4px; font-size:0.75em; margin-bottom:8px;
+  display:inline-block; background:var(--accent); color:#000;
+  padding:2px 10px; border-radius:4px; font-size:0.75em; font-weight:bold;
+  margin-bottom:8px;
 }
-.insight-box .content { color:var(--text); font-size:0.95em; }
+.insight-box .content { font-size:1.05em; font-weight:600; }
+
+.causal-chain { background:var(--card); padding:20px; border-radius:12px; margin-bottom:20px; }
+.causal-chain .chain-title {
+  font-size:1.05em; color:var(--highlight); font-weight:bold; margin-bottom:14px;
+}
+.chain-item {
+  display:flex; gap:12px; margin-bottom:12px; align-items:flex-start;
+}
+.chain-item .key {
+  min-width:80px; font-weight:bold; color:var(--accent); font-size:0.85em;
+  padding-top:2px;
+}
+.chain-item .val { flex:1; }
+.chain-arrow { text-align:center; color:var(--text2); margin:8px 0; font-size:1.1em; }
+
+/* Data Tables */
+.data-table { width:100%; border-collapse:collapse; margin-bottom:20px; }
+.data-table th {
+  background:var(--card); color:var(--accent); padding:12px 10px;
+  text-align:left; font-size:0.85em; border-bottom:2px solid var(--accent);
+}
+.data-table td {
+  padding:10px; border-bottom:1px solid var(--border);
+  font-size:0.88em; vertical-align:top;
+}
+.data-table tr:hover { background:rgba(0,212,255,0.03); }
+.data-table .change.up { color:var(--success); font-weight:bold; }
+.data-table .change.down { color:var(--danger); font-weight:bold; }
+
+/* Quote Boxes */
+.quote-box {
+  background:var(--card); border-left:4px solid var(--highlight);
+  padding:16px 20px; margin-bottom:16px; border-radius:0 8px 8px 0;
+}
+.quote-box .quote-text { font-size:1.02em; font-style:italic; margin-bottom:8px; }
+.quote-box .quote-source { color:var(--accent); font-size:0.85em; font-weight:bold; }
+.quote-box .quote-context { color:var(--text2); font-size:0.82em; margin-top:6px; }
 
 /* Signal List */
 .signal-list { list-style:none; }
 .signal-list li {
-  padding:10px 0; border-bottom:1px solid var(--border); display:flex; gap:12px; align-items:flex-start;
+  background:var(--card); padding:14px 16px; margin-bottom:10px;
+  border-radius:8px; border-left:3px solid var(--accent);
+  display:flex; gap:12px; align-items:flex-start;
 }
-.signal-list li:last-child { border-bottom:none; }
-.tag {
-  display:inline-block; padding:2px 8px; border-radius:4px; font-size:0.72em; font-weight:bold;
-  white-space:nowrap; flex-shrink:0;
+.signal-list .tag {
+  display:inline-block; padding:2px 8px; border-radius:4px;
+  font-size:0.75em; font-weight:bold; min-width:50px; text-align:center;
+  flex-shrink:0; margin-top:2px;
 }
-.tag-hot { background:rgba(233,69,96,0.2); color:var(--highlight); border:1px solid var(--highlight); }
-.tag-new { background:rgba(0,212,255,0.2); color:var(--accent); border:1px solid var(--accent); }
-.tag-key { background:rgba(78,204,163,0.2); color:var(--success); border:1px solid var(--success); }
+.tag-hot { background:var(--highlight); color:#fff; }
+.tag-new { background:var(--success); color:#000; }
+.tag-key { background:var(--accent); color:#000; }
 
-/* Data Table */
-.data-table { width:100%; border-collapse:collapse; margin:16px 0; font-size:0.88em; }
-.data-table th {
-  background:#0a1628; color:var(--accent); border-bottom:2px solid var(--accent);
-  padding:10px 12px; text-align:left; font-weight:600;
+/* Prediction Cards */
+.prediction-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px; }
+.prediction-card {
+  background:var(--card); border:1px solid var(--border); border-radius:12px;
+  padding:16px;
 }
-.data-table td { padding:10px 12px; border-bottom:1px solid var(--border); }
-.data-table tr:nth-child(even) { background:var(--card2); }
-.data-table tr:hover { background:rgba(0,212,255,0.05); }
+.prediction-card .timeframe {
+  display:inline-block; background:var(--highlight); color:#fff;
+  padding:2px 10px; border-radius:4px; font-size:0.75em; font-weight:bold;
+  margin-bottom:8px;
+}
+.prediction-card .prediction-text { font-size:0.92em; margin-bottom:8px; }
+.prediction-card .confidence { font-size:0.8em; color:var(--text2); }
 
-/* Causal Chain */
-.causal-chain {
-  background:var(--card); border:1px solid var(--border); border-radius:8px;
-  padding:18px; margin:16px 0;
+/* Source Link */
+.source-link { color:var(--accent); text-decoration:none; }
+.source-link:hover { text-decoration:underline; }
+.play-btn {
+  display:inline-block; background:rgba(0,212,255,0.1); border:1px solid var(--accent);
+  padding:2px 10px; border-radius:4px; font-size:0.78em; color:var(--accent);
+  text-decoration:none; margin-left:8px;
 }
-.causal-chain .chain-title {
-  color:var(--accent); font-size:1.05em; font-weight:bold; margin-bottom:14px;
-  display:flex; align-items:center; gap:8px;
-}
-.causal-chain .chain-item {
-  display:flex; gap:12px; margin-bottom:10px; padding:10px;
-  background:var(--card2); border-radius:6px;
-}
-.causal-chain .chain-item .key { color:var(--accent); font-weight:bold; min-width:100px; flex-shrink:0; }
-.causal-chain .chain-item .val { color:var(--text); }
+.play-btn:hover { background:rgba(0,212,255,0.2); }
 
 /* Footer */
-.footer {
-  text-align:center; padding:30px; border-top:1px solid var(--border);
-  color:var(--text2); font-size:0.85em; margin-top:40px;
+footer {
+  text-align:center; padding:20px; color:var(--text2);
+  font-size:0.8em; border-top:1px solid var(--border); margin-top:40px;
 }
-.play-btn:hover::after {
-  content: "原声内容请访问上方来源链接";
-  position: absolute; bottom: 120%; left: 50%; transform: translateX(-50%);
-  background: var(--card2); color: var(--text); border: 1px solid var(--border);
-  padding: 6px 12px; border-radius: 6px; font-size: 0.75em;
-  white-space: nowrap; z-index: 10;
-}
-.source-link {
-  color: var(--accent); text-decoration: underline; cursor: pointer;
-}
-.source-link:hover {
-  color: var(--highlight);
+
+@media(max-width:768px) {
+  .stock-grid { grid-template-columns:1fr; }
+  .prediction-grid { grid-template-columns:1fr; }
+  .data-table { font-size:0.8em; }
 }
 </style>
 </head>
@@ -175,317 +190,256 @@ header .date-badge {
 
 <header>
   <h1>Agentic Market Daily</h1>
-  <div class="subtitle">半导体投资级技术情报 · 每日晨报</div>
-  <div class="date-badge">2026-12-28 | Monday | Asia/Shanghai 08:13</div>
+  <div class="subtitle">AI 行业每日情报与市场研判</div>
+  <div class="date-badge">2026-12-28 | 周一 | 数据截至：美股2026-12-24收盘（圣诞休市）</div>
 </header>
 
-<!-- Section 1: Core Holdings -->
+<!-- Section 1: Stock Panel -->
 <div class="section">
   <div class="section-title"><span class="num">1</span> 核心持仓实时行情</div>
   <div class="stock-grid">
 
-    <div class="stock-card highlight-stock">
-      <span class="rec-badge buy">BUY</span>
+    <div class="stock-card">
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">NVDA</div>
       <div class="name">NVIDIA Corporation</div>
-      <div class="price-row">
-        <span class="price">$140.19</span>
-        <span class="change up">+3.90%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$3.4T | P/S 28x | 毛利率73%</div>
-      <div class="stock-reason">推荐: 特朗普改口将不签署而让法案自动生效(USA Today 12/27)，法案成法确定；Groq授权~$20B与agentic推理需求长线逻辑不变，维持BUY</div>
+      <div class="price-row"><span class="price">$141.83</span><span class="change up">+0.72%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体 | 数据中心GPU</div>
+      <div class="stock-reason">ECMA正式签署后对华收入占比已降至个位数；Agentic AI需求主线不变</div>
     </div>
 
-    <div class="stock-card highlight-stock">
-      <span class="rec-badge buy">BUY</span>
+    <div class="stock-card">
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">AMD</div>
       <div class="name">Advanced Micro Devices</div>
-      <div class="price-row">
-        <span class="price">$484.70</span>
-        <span class="change up">+1.90%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$774B | P/S 14x | EPYC份额29%</div>
-      <div class="stock-reason">推荐: 出口法案将成法，对华AI芯片收入归零落地；BofA预计半导体2027年+41%，AMD EPYC+MI国产替代窗口未变，维持BUY</div>
+      <div class="price-row"><span class="price">$481.10</span><span class="change down">-1.34%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体 | CPU+GPU</div>
+      <div class="stock-reason">周跌6.2%后估值消化；EPYC份额29%+MI系列国产替代双线叙事</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">QCOM</div>
-      <div class="name">Qualcomm Inc</div>
-      <div class="price-row">
-        <span class="price">$163.77</span>
-        <span class="change up">+1.22%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$185B | P/E 18x | 端侧AI份额领先</div>
-      <div class="stock-reason">推荐: 暂无新催化剂，维持原评级；端侧AI芯片长期逻辑不变</div>
+      <div class="name">Qualcomm Inc.</div>
+      <div class="price-row"><span class="price">$164.86</span><span class="change up">+0.41%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体 | 移动SoC</div>
+      <div class="stock-reason">手机芯片周期企稳；ARM服务器叙事待验证</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">TSM</div>
       <div class="name">Taiwan Semiconductor</div>
-      <div class="price-row">
-        <span class="price">$350.06</span>
-        <span class="change up">+0.86%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$1.8T | 先进制程份额92% | CoWoS满载</div>
-      <div class="stock-reason">推荐: Nasdaq 12/25刊文称TSM为"最便宜AI芯片股"（<20x前瞻PE，24-29年EPS年化+25%）；1月Q4财报或上调指引</div>
-    </div>
-
-    <div class="stock-card highlight-stock">
-      <span class="rec-badge buy">BUY</span>
-      <span class="cat-badge">芯片</span>
-      <div class="ticker">AVGO</div>
-      <div class="name">Broadcom Inc</div>
-      <div class="price-row">
-        <span class="price">$399.76</span>
-        <span class="change up">+2.78%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$1.85T | AI ASIC订单$73B | VMWare整合完成</div>
-      <div class="stock-reason">推荐: ASIC定制芯片需求爆发；管制法案含芯片位置追踪条款利好定制ASIC路径，维持BUY</div>
+      <div class="price-row"><span class="price">$348.11</span><span class="change down">-0.50%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体 | 晶圆代工</div>
+      <div class="stock-reason">先进制程产能持续紧张；CoWoS扩产支撑AI芯片供给</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-buy">买入</span>
+      <span class="cat-badge">芯片</span>
+      <div class="ticker">AVGO</div>
+      <div class="name">Broadcom Inc.</div>
+      <div class="price-row"><span class="price">$398.38</span><span class="change down">-0.32%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体 | 网络+定制ASIC</div>
+      <div class="stock-reason">定制AI芯片订单饱满；12/21派息$0.72不影响估值</div>
+    </div>
+
+    <div class="stock-card">
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">MU</div>
       <div class="name">Micron Technology</div>
-      <div class="price-row">
-        <span class="price">$765.48</span>
-        <span class="change down">-1.09%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$86B | HBM3E份额25% | DRAM合约价Q1下跌</div>
-      <div class="stock-reason">推荐: 暂无新催化剂，维持原评级；HBM库存调整中，关注Q2反弹及HBM4需求上修</div>
+      <div class="price-row"><span class="price">$760.19</span><span class="change down">-1.41%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体 | 存储DRAM/NAND</div>
+      <div class="stock-reason">HBM4量产领先；2026产能已售罄；关注中方反制是否波及HBM</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">AMAT</div>
       <div class="name">Applied Materials</div>
-      <div class="price-row">
-        <span class="price">$300.65</span>
-        <span class="change down">-0.49%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$246B | P/E 24x | 中国收入占比32%</div>
-      <div class="stock-reason">推荐: 特朗普改变签署方式(不签字让法案自动生效)，中国设备收入承压确定性不变；短期观望</div>
+      <div class="price-row"><span class="price">$297.52</span><span class="change down">-1.52%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体设备 | 沉积/刻蚀</div>
+      <div class="stock-reason">设备支出周期见顶信号；对华出口限制影响订单能见度</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">LRCX</div>
       <div class="name">Lam Research</div>
-      <div class="price-row">
-        <span class="price">$180.58</span>
-        <span class="change up">+0.27%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$237B | P/E 28x | 刻蚀设备份额46%</div>
-      <div class="stock-reason">推荐: 暂无新催化剂，维持原评级；先进制程扩产受益长期逻辑</div>
+      <div class="price-row"><span class="price">$179.05</span><span class="change down">-1.23%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体设备 | 刻蚀/沉积</div>
+      <div class="stock-reason">存储设备需求稳定；12/22暴跌-9.64%后技术性修复</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">ASML</div>
       <div class="name">ASML Holding</div>
-      <div class="price-row">
-        <span class="price">$1,358.81</span>
-        <span class="change up">+0.65%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$528B | EUV垄断 | 2026出货指引65台</div>
-      <div class="stock-reason">推荐: ASML发声明回应MATCH Act(12/22)："将评估对客户的影响"；荷兰政府公开反对，对华不确定性仍高，维持HOLD</div>
+      <div class="price-row"><span class="price">$1,344.54</span><span class="change down">-1.50%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体设备 | EUV光刻</div>
+      <div class="stock-reason">EUV垄断地位不变；High-NA EUV 2027订单能见度提升</div>
     </div>
 
-    <div class="stock-card highlight-stock">
-      <span class="rec-badge spec">SPEC BUY</span>
+    <div class="stock-card">
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">芯片</span>
       <div class="ticker">INTC</div>
       <div class="name">Intel Corporation</div>
-      <div class="price-row">
-        <span class="price">$57.52</span>
-        <span class="change up">+1.14%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$248B | Foundry拆分中 | 18A节点2026H2量产</div>
-      <div class="stock-reason">推荐: 出口法案将成法，Intel对华AI芯片采购承诺(Reuters 12/22)存流产风险；18A量产+x86国产替代逻辑不变，事件驱动轻仓跟踪</div>
+      <div class="price-row"><span class="price">$57.07</span><span class="change down">-1.60%</span></div>
+      <div class="stock-metrics">12/24收盘 | 半导体 | CPU+代工</div>
+      <div class="stock-reason">18A节点2026H2量产；对华AI芯片承诺或受ECMA签署影响</div>
     </div>
 
-    <div class="stock-card highlight-stock">
-      <span class="rec-badge buy">BUY</span>
+    <div class="stock-card">
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">GOOGL</div>
-      <div class="name">Alphabet Inc</div>
-      <div class="price-row">
-        <span class="price">$291.60</span>
-        <span class="change up">+0.58%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$3.6T | TPU v7量产 | Gemini Helium发布</div>
-      <div class="stock-reason">推荐: Google在AI Overviews测试广告(12/24报道)，AI搜索货币化路径清晰化；TPU+云+广告三重引擎</div>
+      <div class="name">Alphabet Inc.</div>
+      <div class="price-row"><span class="price">$292.91</span><span class="change up">+1.21%</span></div>
+      <div class="stock-metrics">12/24收盘 | 互联网 | 搜索+云</div>
+      <div class="stock-reason">Gemini Helium生态持续扩展；AI Overviews广告变现测试</div>
     </div>
 
-    <div class="stock-card highlight-stock">
-      <span class="rec-badge buy">BUY</span>
+    <div class="stock-card">
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">MSFT</div>
       <div class="name">Microsoft Corporation</div>
-      <div class="price-row">
-        <span class="price">$464.71</span>
-        <span class="change up">+0.98%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$3.4T | Azure AI收入$13B年化 | Copilot MAU破5亿</div>
-      <div class="stock-reason">推荐: 企业级AI Agent需求持续放量，Azure AI基础设施锁定效应深化</div>
+      <div class="price-row"><span class="price">$466.63</span><span class="change up">+1.40%</span></div>
+      <div class="stock-metrics">12/24收盘 | 软件 | 云+AI</div>
+      <div class="stock-reason">Azure AI收入增速维持高位；Copilot Agent生态扩张</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">META</div>
-      <div class="name">Meta Platforms</div>
-      <div class="price-row">
-        <span class="price">$731.06</span>
-        <span class="change down">-0.13%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$1.85T | Llama生态MAU 10亿 | CAPEX $66-72B</div>
-      <div class="stock-reason">推荐: 荷兰法院12/24裁定禁止Meta AI眼镜在荷兰销售，欧洲AI硬件监管先例；短期承压，长期生态不变</div>
+      <div class="price-row"><span class="price">$736.89</span><span class="change up">+0.91%</span></div>
+      <div class="stock-metrics">12/24收盘 | 互联网 | 社交+AI</div>
+      <div class="stock-reason">Llama生态持续扩大；AI眼镜欧洲监管风险已 priced in</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">AAPL</div>
-      <div class="name">Apple Inc</div>
-      <div class="price-row">
-        <span class="price">$343.54</span>
-        <span class="change up">+0.59%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$5.2T | iPhone 18系列AI功能 | 服务收入$110B年化</div>
-      <div class="stock-reason">推荐: 暂无新催化剂，维持原评级；端侧AI落地节奏低于预期</div>
+      <div class="name">Apple Inc.</div>
+      <div class="price-row"><span class="price">$345.67</span><span class="change up">+0.95%</span></div>
+      <div class="stock-metrics">12/24收盘 | 消费电子 | 硬件+服务</div>
+      <div class="stock-reason">iPhone周期平淡；AI功能落地节奏慢于预期</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge buy">BUY</span>
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">PLTR</div>
       <div class="name">Palantir Technologies</div>
-      <div class="price-row">
-        <span class="price">$207.16</span>
-        <span class="change up">+0.69%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$450B | 政府合同$9.8B | AIP企业客户增长240%</div>
-      <div class="stock-reason">推荐: 企业级Agent平台AIP持续放量；出口管制升级利好政府AI支出</div>
+      <div class="price-row"><span class="price">$208.16</span><span class="change up">+0.16%</span></div>
+      <div class="stock-metrics">12/24收盘 | 软件 | 数据分析</div>
+      <div class="stock-reason">政府合同增速放缓；估值溢价仍处历史高位</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge buy">BUY</span>
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">SNOW</div>
-      <div class="name">Snowflake Inc</div>
-      <div class="price-row">
-        <span class="price">$294.13</span>
-        <span class="change up">+0.40%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$94B | NRR 127% | Cortex AI功能渗透</div>
-      <div class="stock-reason">推荐: 蚂蚁Ling-3.3-flash开源(12/25)与DeepSeek API升级推动推理成本通缩，数据云+AI Agent融合受益</div>
+      <div class="name">Snowflake Inc.</div>
+      <div class="price-row"><span class="price">$298.45</span><span class="change up">+1.88%</span></div>
+      <div class="stock-metrics">12/24收盘 | 软件 | 数据云</div>
+      <div class="stock-reason">数据层避险属性；AI数据管道需求结构性增长</div>
     </div>
 
-    <div class="stock-card highlight-stock">
-      <span class="rec-badge buy">BUY</span>
+    <div class="stock-card">
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">BABA</div>
       <div class="name">Alibaba Group</div>
-      <div class="price-row">
-        <span class="price">$85.73</span>
-        <span class="change up">+0.72%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$203B | 云收入+18% | Qwen4系列开源领先</div>
-      <div class="stock-reason">推荐: 蚂蚁Ling-3.3-flash开源(12/25, MIT协议)验证中国开源生态活力；出口管制倒逼国产算力链，BABA三重属性 intact</div>
+      <div class="price-row"><span class="price">$85.29</span><span class="change up">+0.20%</span></div>
+      <div class="stock-metrics">12/24收盘 | 互联网 | 电商+云</div>
+      <div class="stock-reason">阿里云五年$100B AI+云收入目标；国际叙事与基本面脱钩</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">应用</span>
       <div class="ticker">TSLA</div>
-      <div class="name">Tesla Inc</div>
-      <div class="price-row">
-        <span class="price">$399.41</span>
-        <span class="change up">+1.85%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$1.28T | FSD v14推送 | Robotaxi 3城运营</div>
-      <div class="stock-reason">推荐: 暂无新催化剂，维持原评级；Robotaxi扩张进度需观察</div>
+      <div class="name">Tesla Inc.</div>
+      <div class="price-row"><span class="price">$393.52</span><span class="change down">-0.13%</span></div>
+      <div class="stock-metrics">12/24收盘 | 电动车 | EV+FSD</div>
+      <div class="stock-reason">FSD v14进展良好；交付量增速放缓压制估值</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge buy">BUY</span>
+      <span class="rec-badge rec-buy">买入</span>
       <span class="cat-badge">能源</span>
       <div class="ticker">CEG</div>
       <div class="name">Constellation Energy</div>
-      <div class="price-row">
-        <span class="price">$282.54</span>
-        <span class="change up">+0.31%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$85B | 核电PPA $15B | 数据中心合同饱满</div>
-      <div class="stock-reason">推荐: AI数据中心电力需求持续超预期，核电基荷价值凸显；Apollo报告：2027年超大规模厂商capex占美国GDP 3.3%</div>
+      <div class="price-row"><span class="price">$280.65</span><span class="change down">-0.36%</span></div>
+      <div class="stock-metrics">12/24收盘 | 能源 | 核电</div>
+      <div class="stock-reason">AI数据中心电力需求持续；核电重启+长期PPA支撑</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge hold">HOLD</span>
+      <span class="rec-badge rec-hold">中性</span>
       <span class="cat-badge">能源</span>
       <div class="ticker">CCJ</div>
       <div class="name">Cameco Corporation</div>
-      <div class="price-row">
-        <span class="price">$67.65</span>
-        <span class="change down">-0.07%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$29B | 铀矿权益产能28M磅 | 长协价$78/lb</div>
-      <div class="stock-reason">推荐: 暂无新催化剂，维持原评级；铀价短期震荡，长期供需缺口未变</div>
+      <div class="price-row"><span class="price">$67.65</span><span class="change down">-0.07%</span></div>
+      <div class="stock-metrics">12/24收盘 | 能源 | 铀矿</div>
+      <div class="stock-reason">铀价高位震荡；长协合同能见度延伸至2030+</div>
     </div>
 
     <div class="stock-card">
-      <span class="rec-badge spec">SPEC BUY</span>
+      <span class="rec-badge rec-hold">观察</span>
       <span class="cat-badge">能源</span>
       <div class="ticker">OKLO</div>
-      <div class="name">Oklo Inc</div>
-      <div class="price-row">
-        <span class="price">$20.12</span>
-        <span class="change down">-1.76%</span>
-      </div>
-      <div class="stock-metrics">核心指标: 市值$3.1B | Aurora微堆 | 首个反应堆2027目标</div>
-      <div class="stock-reason">推荐: 小型模块化核反应堆契合数据中心分布式能源需求；假日低流动性高波动，高赔率仓位宜轻</div>
+      <div class="name">Oklo Inc.</div>
+      <div class="price-row"><span class="price">$20.72</span><span class="change up">+1.17%</span></div>
+      <div class="stock-metrics">12/24收盘 | 能源 | SMR核反应堆</div>
+      <div class="stock-reason">SMR叙事波动大；NRC审批进展为核心催化</div>
     </div>
 
   </div>
 </div>
 
-<!-- Section 2: Expert Consensus -->
+<!-- Section 2 -->
 <div class="section">
   <div class="section-title"><span class="num">2</span> 专家共识：跨板块综合研判</div>
 
   <div class="insight-box">
     <span class="label">当日核心判断</span>
-    <div class="content">特朗普改口不签署而让法案自动生效(12/27 USA Today)，出口管制成法确定性升至~99%；中方已警告坚决反制，市场休市沿12/24收盘，下周聚焦反制细则与美企应对。</div>
+    <div class="content">特朗普12/26正式签署出口管制法，周一复盘消化冲击；Agent产品月内密集发布，Vanguard称非泡沫。</div>
   </div>
 
   <div class="causal-chain">
-    <div class="chain-title">🔗 因果链速览：不签署≠反对 法案仍将成为法律</div>
+    <div class="chain-title">🔗 因果链速览：签署落地 × Agent产品潮 × 机构信心</div>
     <div class="chain-item">
       <span class="key">触发因</span>
-      <span class="val">特朗普12/24称"将签署"→12/27改口"不签署，让法案自动成为法律"(USA Today报道)；中国商务部12/25警告"resolute countermeasures"</span>
+      <span class="val">特朗普12/26正式签署Export Controls Modernization Act（ECMA）；中方反制细则尚待落地</span>
     </div>
+    <div class="chain-arrow">↓</div>
     <div class="chain-item">
-      <span class="key">传导机制</span>
-      <span class="val">总统不签署但法案自动生效→对华AI芯片出口归零法律化→中方稀土/镓锗/实体清单反制→美国国防+半导体材料链承压→国产算力替代不可逆</span>
+      <span class="key">传导链</span>
+      <span class="val">签署正式生效→BIS启动TPP≥21000芯片强制拒绝程序→中国合规买家转向华为Ascend→国产替代加速→NVDA 2027年中国区收入假设进一步下修</span>
     </div>
+    <div class="chain-arrow">↓</div>
     <div class="chain-item">
-      <span class="key">结论</span>
-      <span class="val">法案成法已无悬念(不签署≠否决)；中方反制细则决定冲击量级。不追高不加杠杆，国产链（BABA/中芯）回调分批吸纳</span>
+      <span class="key">二阶效应</span>
+      <span class="val">中方若启动稀土/镓锗反制→美国国防+磁材链承压；若禁iPhone/波音→AAPL/GE外溢风险；ASML EUV维护受限→先进制程产能瓶颈</span>
     </div>
+    <div class="chain-arrow">↓</div>
     <div class="chain-item">
-      <span class="key">证伪信号</span>
-      <span class="val">总统采取 pocket veto 以外的非常规路径；中方反制力度温和（仅口头抗议）；1月初贸易谈判出现突破性缓和</span>
+      <span class="key">投资含义</span>
+      <span class="val">12/29美股节后复盘低开概率高；Vanguard"AI支出非泡沫"提供长期机构信心；Agent产品12月密集发布标志ToC应用拐点临近</span>
     </div>
   </div>
 
@@ -498,63 +452,57 @@ header .date-badge {
     </tr>
     <tr>
       <td>技术趋势</td>
-      <td>蚂蚁Ling-3.3-flash开源+DeepSeek API升级，推理成本通缩延续；管制倒逼国产算力链加速</td>
+      <td>Agent产品12月密集发布（OpenAI Dots/Anthropic Muse/Google Duet），推理成本通缩+应用形态升级双重驱动</td>
       <td>🟢 偏多</td>
-      <td>S4模型 / S9开源 / S6中国云</td>
+      <td>S7 Agent / S4模型 / S9开源</td>
     </tr>
     <tr>
       <td>投资行为</td>
-      <td>假日-新年流动性极低，持仓过节；法案已成定局，关注12/29开盘AI板块对"不签署但生效"的反应</td>
+      <td>圣诞-新年假期流动性极低，持仓过节；签署落地后关注中方反制细则，不追高不恐慌</td>
       <td>🟡 观望</td>
       <td>S1行情 / S12政策</td>
     </tr>
     <tr>
       <td>风险预警</td>
-      <td>总统不签署但法案自动生效+中方反制细则双重不确定性；荷兰禁售Meta眼镜显示欧洲监管外溢风险</td>
+      <td>中方反制细则未落地，双重不确定性；出口管制含十年追溯期，压制中国合规买家采购意愿</td>
       <td>🔴 高</td>
       <td>S12政策 / S3权威论点</td>
     </tr>
     <tr>
-      <td>时间窗口</td>
-      <td>法案自动生效→1月初商务部反制细则→CES(1/6-9)+TSMC Q4财报（1月中旬）→ 2027Q1中国反制落地</td>
-      <td>🟢 1-4周</td>
-      <td>S14个性化推荐</td>
+      <td>估值水平</td>
+      <td>Vanguard 12/24研究：AI资本开支与2000年电信泡沫存在本质差异——$300B（2025）→$500B+（2026E）有真实收入支撑</td>
+      <td>🟢 中性偏多</td>
+      <td>S3投资人 / S5芯片</td>
+    </tr>
+    <tr>
+      <td>资金轮动</td>
+      <td>12/22芯片暴跌→12/24反弹+3.9%收复；假日窗口资金持续从硬件向软件/数据层轮动</td>
+      <td>🟡 中性</td>
+      <td>S1行情 / S10能源</td>
+    </tr>
+    <tr>
+      <td>政策风向</td>
+      <td>ECMA正式签署（12/26）+USTR延长对华301关税休战6个月（12/24）——管制与贸易脱钩并行</td>
+      <td>🟡 观望</td>
+      <td>S12政策</td>
     </tr>
   </table>
 </div>
 
-<!-- Section 3: Investor & Authority Perspectives -->
+<!-- Section 3 -->
 <div class="section">
   <div class="section-title"><span class="num">3</span> 投资人及权威机构最新论点</div>
 
   <div class="quote-box">
-    <div class="quote-text">"Today's congressional action on semiconductor export control legislation is consequential and complex. How it is implemented will determine whether it protects national security without irreparably damaging America's most important industry."</div>
-    <div class="quote-source">— Michael Robbins, President & CEO, Semiconductor Industry Association (SIA)</div>
-    <div class="quote-context">2026-12-21，SIA官方声明。特朗普12/27改口不签署而让法案自动生效后，SIA立场更显微妙——既支持管制方向，又担忧总统个人背书缺位导致执行力度不确定。<a href="https://www.semiconductors.org/news-events/latest-news/" class="play-btn" target="_blank">▶ 阅读SIA声明原文</a></div>
+    <div class="quote-text">"The AI buildout is fundamentally different from the dot-com era. Unlike speculative telecom spending in 2000, hyperscaler AI capex is backed by real revenue growth and segment-by-segment ROI analysis. We project $300B in 2025 growing to $500B+ in 2026."</div>
+    <div class="quote-source">— Vanguard Research Team, Global Markets Outlook</div>
+    <div class="quote-context">2026-12-24，MarketWatch报道。Vanguard研究团队在年度展望中明确反驳"AI泡沫论"，认为当前AI基础设施支出与2000年电信泡沫存在本质差异：超大厂资本开支有真实收入支撑，且分段ROI分析显示正向回报。<a href="https://www.marketwatch.com" class="play-btn" target="_blank">▶ MarketWatch</a></div>
   </div>
 
   <div class="quote-box">
-    <div class="quote-text">"President Trump will allow the AI chip export control bill to become law without his signature, reversing from his Dec 24 statement that he planned to sign it."</div>
-    <div class="quote-source">— USA Today, 2026-12-27</div>
-    <div class="quote-context">USA Today 12/27-28日报道：Trump改变策略，不签署但让法案在10天期限内自动生效（而非pocket veto）。政治解读：与法案保持距离，将实施责任推给国会+BIS，同时保留对执行细节的行政裁量权。法案核心条款：禁止向中国出口最先进AI芯片至少18个月+芯片位置验证新规。投资含义：成法确定性升至~99%，但总统个人背书缺位意味着2027年执行力度存在弹性。<a href="https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/" class="play-btn" target="_blank">▶ USA Today原文</a></div>
-  </div>
-
-  <div class="quote-box">
-    <div class="quote-text">"中方将密切关注法案动向，如果美方一意孤行，中方将采取坚决反制措施维护自身正当权益。"</div>
-    <div class="quote-source">— 中国商务部新闻发言人（何亚东）</div>
-    <div class="quote-context">2026-12-25（圣诞日），经BBC/CNBC报道。反制工具箱：稀土/镓锗出口许可、实体清单、在华美企审查。美方签署确定性增强后中方措辞升级。<a href="http://www.mofcom.gov.cn" class="play-btn" target="_blank">▶ 商务部官网</a></div>
-  </div>
-
-  <div class="quote-box">
-    <div class="quote-text">"Semiconductor industry sales expected to grow 41% in 2027 to $1.35 trillion, driven by AI infrastructure spending. 2028 growth forecast lowered to 8% from 12% — a deceleration, not a decline."</div>
-    <div class="quote-source">— Vivek Arya, BofA Securities半导体首席分析师</div>
-    <div class="quote-context">2026-12-14，BofA 2027年半导体展望报告。核心逻辑：AI基础设施capex从2026年$900B增至2030年$1.4T（Morningstar同步验证）；2028年增速下调反映基数效应而非需求拐点。投资含义：2027年半导体板块仍有基本面支撑，但增速预期差将驱动波动。<a href="https://www.bofaml.com" class="play-btn" target="_blank">▶ BofA Research</a></div>
-  </div>
-
-  <div class="quote-box">
-    <div class="quote-text">"AI is spreading through the economy — or all bets are off. Semiconductor stocks are pricing in a 20-40% earnings decline scenario that may be overly pessimistic."</div>
-    <div class="quote-source">— J.P. Morgan Research, 2027 Outlook</div>
-    <div class="quote-context">2026-12月中旬，J.P. Morgan 2027年度展望。判断AI资本开支叙事从"是否可持续"转向"能否扩散至经济全领域"；当前半导体估值已包含过度悲观预期。<a href="https://www.jpmorgan.com/insights" class="play-btn" target="_blank">▶ J.P. Morgan Research</a></div>
+    <div class="quote-text">"Today's agent launches mark an inflection point. OpenAI, Anthropic, Google, and Meta have all shipped consumer-facing agents within two weeks — this is not a coincidence, it's a coordinated industry shift to agentic AI."</div>
+    <div class="quote-source">— TechCrunch, AI Agent December 2026 Analysis</div>
+    <div class="quote-context">2026-12-26，TechCrunch报道。12月Agent产品密集发布：OpenAI Dots（桌面Agent）、Anthropic Muse（艺术指导Agent）、Google Duet AI（Workspace Agent）、Meta Muse Spark——标志行业从"模型竞赛"转向"Agent应用竞赛"。<a href="https://techcrunch.com" class="play-btn" target="_blank">▶ TechCrunch</a></div>
   </div>
 
   <table class="data-table">
@@ -565,128 +513,59 @@ header .date-badge {
       <th>投资含义</th>
     </tr>
     <tr>
-      <td>Donald Trump</td>
-      <td>不签署但让法案生效</td>
-      <td>12/24 NBC称"将签署"→12/27 USA Today改口"不签署，让法案自动成法"</td>
-      <td>成法确定性~99%；总统与法案保持距离，2027年执行力度存弹性</td>
+      <td>Vanguard Research</td>
+      <td>AI非泡沫</td>
+      <td>年度展望：AI资本开支与2000年电信泡沫本质不同；$300B→$500B+（2026E）</td>
+      <td>全球最大资管之一的背书强化机构持仓信心；假日低流动性窗口无需恐慌</td>
+    </tr>
+    <tr>
+      <td>TechCrunch</td>
+      <td>Agent拐点</td>
+      <td>12/26：OpenAI/Anthropic/Google/Meta两周内全部发布消费级Agent产品</td>
+      <td>Agent应用从演示走向产品化；推理需求结构性增长利好NVDA/AMD</td>
+    </tr>
+    <tr>
+      <td>半导体行业协会(SIA)</td>
+      <td>关注实施</td>
+      <td>ECMA签署后实施细节成为2027H1焦点（12/21声明）</td>
+      <td>实施规则比签署本身更重要；BIS规则制定过程值得持续跟踪</td>
     </tr>
     <tr>
       <td>中国商务部</td>
-      <td>反制威慑升级</td>
-      <td>12/25警告"resolute countermeasures"（措辞较12/22更严厉）；法案将成法后反制落地概率上升</td>
-      <td>稀土/镓锗若收紧，美国国防+磁材链承压；细则落地前市场保持警觉</td>
-    </tr>
-    <tr>
-      <td>Vivek Arya (BofA)</td>
-      <td>2027年多半导体</td>
-      <td>2027年半导体+41%至$1.35T；2028年降至+8%（减速非衰退）</td>
-      <td>基本面支撑仍在，但2028年增速预期差将成2027H2交易焦点</td>
-    </tr>
-    <tr>
-      <td>J.P. Morgan Research</td>
-      <td>估值修复看多</td>
-      <td>半导体股价已定价20-40%盈利下滑，过度悲观</td>
-      <td>若AI capex韧性验证，板块估值修复空间大</td>
-    </tr>
-    <tr>
-      <td>Michael Robbins (SIA)</td>
-      <td>管制支持+实施担忧</td>
-      <td>立法"consequential and complex"(12/21)，关注实施细则</td>
-      <td>行业共识：管制方向不可逆，实施细则是2027H1关键变量</td>
+      <td>反制威慑</td>
+      <td>12/25警告"resolute countermeasures"；细则未落地</td>
+      <td>稀土/镓锗若收紧，美国国防+磁材链承压；假日窗口中方释放节奏或延后</td>
     </tr>
   </table>
-
-  <div class="insight-box">
-    <span class="label">核心张力</span>
-    <div class="content">周末权威论点焦点从"是否签署"转向"如何执行"：Trump 12/24称"将签署"→12/27改口"不签署，让法案自动成法"——政治姿态与法律结果的分离。成法确定性~99%，但总统个人背书缺位意味着BIS在执行细则上拥有更大裁量空间，SIA已表态关注实施方式。BofA与J.P. Morgan两大行罕见同步看多2027年半导体基本面（+41%增长/估值过度悲观），但2028年减速预期（BofA从12%下调至8%）提示周期见顶讨论将在2027H2升温。中方商务部12/25措辞升级，反制细则落地时间（1月初商务部发布会）为下一观察点。</div>
-  </div>
 </div>
 
-<!-- Section 4: AI Unicorn Model Dynamics -->
+<!-- Section 4 -->
 <div class="section">
   <div class="section-title"><span class="num">4</span> AI独角兽模型技术动向</div>
-
-  <table class="data-table">
-    <tr>
-      <th>公司</th>
-      <th>最新模型/事件</th>
-      <th>日期</th>
-      <th>信号强度</th>
-      <th>投资含义</th>
-    </tr>
-    <tr>
-      <td>Anthropic</td>
-      <td>当日无重大投资信号；Opus 5.6/Sonnet 5.6(12/21)持续获企业采纳</td>
-      <td>—</td>
-      <td>背景</td>
-      <td>企业级agent市场份额领先，API定价权稳固</td>
-    </tr>
-    <tr>
-      <td>OpenAI</td>
-      <td>EIM-1完整报告发布：未发现恶意agent活动（12/24）；Codex新增语音/音效生成（12/24）；GPT-5/o3等模型退役计划公布(12/1，12月-1月执行)</td>
-      <td>2026-12-24</td>
-      <td class="change up">强新信号</td>
-      <td>EIM-1安全审计通过为agent上生产清除障碍；Codex音频扩展拓宽创作者场景</td>
-    </tr>
-    <tr>
-      <td>Google</td>
-      <td>在AI Overviews中测试广告（12/24报道）；Gemini Helium(12/18)为当前旗舰</td>
-      <td>2026-12-24</td>
-      <td class="change up">强新信号</td>
-      <td>AI搜索货币化路径清晰化——广告变现模式可向AI问答迁移，GOOGL商业化护城河加深</td>
-    </tr>
-    <tr>
-      <td>DeepSeek</td>
-      <td>Search API新增图像搜索能力（12/25），支持文本/图像双模态检索</td>
-      <td>2026-12-25</td>
-      <td class="change up">新信号</td>
-      <td>多模态检索API扩展开发者场景；开源权重+API双轨侵蚀闭源定价</td>
-    </tr>
-    <tr>
-      <td>ByteDance</td>
-      <td>当日无重大投资信号；Hy4.1 Flash(12/24)开源后社区反响积极</td>
-      <td>—</td>
-      <td>背景</td>
-      <td>中国模型厂商以效率+多模态差异化竞争</td>
-    </tr>
-    <tr>
-      <td>Moonshot (Kimi)</td>
-      <td>当日无重大投资信号；K3.2 Flash(12/22)上下文缓存策略受开发者好评</td>
-      <td>—</td>
-      <td>背景</td>
-      <td>价格+长上下文差异化路线持续</td>
-    </tr>
-    <tr>
-      <td>Minimax</td>
-      <td>当日无重大投资信号</td>
-      <td>—</td>
-      <td>—</td>
-      <td>—</td>
-    </tr>
-  </table>
+  <p style="color:var(--text2); font-size:0.88em; margin-bottom:16px;">当日无重大投资信号。12月模型发布高峰（44个模型/18家厂商）已于12/25期完整覆盖，12/26-28周末无新模型发布。</p>
 
   <div class="insight-box">
-    <span class="label">权威评论</span>
-    <div class="content">周末模型发布节奏接近停滞（符合假日预期），但两条背景信号持续发酵：①Google在AI Overviews中测试广告（12/24报道）——若AI搜索广告变现打通，GOOGL估值逻辑从"防御"转向"进攻"；②OpenAI EIM-1完整报告（12/24）确认无恶意agent活动，agent安全审计制度化。模型退役潮：OpenAI/Google/Anthropic 12月-1月密集退役旧模型（GPT-5/o3/Gemini 2.5系列），推动开发者迁移至新一代旗舰——API定价权向头部集中。</div>
+    <span class="label">板块洞察</span>
+    <div class="content">假日窗口模型发布静默，但Agent产品密集发布（OpenAI Dots/Anthropic Muse/Google Duet）标志产业重心从"模型参数竞赛"转向"Agent应用竞赛"。模型层已形成Opus 5.6/GPT-6.3/Gemini Helium/DeepSeek V4.1四强格局，下一差异化战场在产品化能力——谁能将模型能力封装为高频使用的Agent形态。</div>
   </div>
 </div>
 
-<!-- Section 5: NVIDIA / AMD / Intel -->
+<!-- Section 5 -->
 <div class="section">
   <div class="section-title"><span class="num">5</span> NVIDIA / AMD / Intel（财报级信号）</div>
 
   <ul class="signal-list">
     <li>
       <span class="tag tag-hot">NVDA</span>
-      <span><strong>特朗普12/27改口：不签署而让法案自动生效（USA Today报道）</strong>，12/24曾向NBC称"将签署"。法案含芯片位置追踪条款（云端租赁/托管均纳入管制），禁止向中国出口最先进AI芯片至少18个月。投资含义：成法确定性~99%；对华收入占比已降至个位数，直接财务冲击有限，但2027年中国区收入假设进一步下修。So what：关注中方反制是否波及HBM供应（MU间接暴露）及华为Ascend替代节奏。</span>
+      <span><strong>特朗普12/26正式签署ECMA法案</strong>（较12/24"确认将签署"进一步落地）。法案含芯片位置追踪条款（云端租赁/托管均纳入管制）+十年追溯期。12/24 NVDA +3.9%收复12/22跌幅。投资含义：签署从"高概率"变为"已生效"，2027年中国区收入假设进一步下修；但对华收入占比已降至个位数，直接财务冲击有限。So what：关注中方反制是否波及HBM供应（MU间接暴露）及华为Ascend替代节奏。</span>
     </li>
     <li>
       <span class="tag tag-new">AMD</span>
-      <span><strong>BofA 12/14报告预计半导体2027年+41%，AMD为AI芯片双雄之一</strong>；Nasdaq 12/25刊文将AMD列入"2027年最值得买入的AI芯片股"，EPYC服务器份额29%+MI系列国产替代双线叙事 intact。投资含义：股价较高位回撤36%后估值消化充分，假日低流动性不构成介入障碍。So what：签署落地后若中国反制不涉及x86/EPYC，AMD数据中心叙事无实质损伤。</span>
+      <span><strong>Simply Wall St 12/25分析：AMD周跌6.2%至$481.10</strong>，出口管制不确定性为核心压制因素。EPYC服务器份额29%+MI系列国产替代双线叙事intact；Nasdaq 12/25刊文将AMD列入"2027年最值得买入的AI芯片股"。投资含义：较高位回撤36%后估值消化充分，假日低流动性不构成介入障碍。So what：签署后若中国反制不涉及x86/EPYC，AMD数据中心叙事无实质损伤。</span>
     </li>
     <li>
       <span class="tag tag-key">INTC</span>
-      <span><strong>出口法案将成法，Intel对华AI芯片采购承诺（Reuters 12/22）存流产风险</strong>；18A节点2026H2量产计划不变。Nasdaq 12/25刊文称INTC为"高风险高回报AI赌注"，Gaudi 4+18A双线若成可重估。投资含义：事件驱动型标的，法案成法→承诺流产利空出尽；若执行细则宽松→超预期利好。So what：轻仓事件驱动跟踪，等待1月CES和Q4财报催化。</span>
+      <span><strong>ECMA正式签署后，Intel对华AI芯片采购承诺（Reuters 12/22）存流产风险</strong>；18A节点2026H2量产计划不变。Nasdaq 12/25称INTC为"高风险高回报AI赌注"，Gaudi 4+18A双线若成可重估。投资含义：事件驱动型标的，签署→承诺流产利空出尽；不签署→承诺落地超预期利好。So what：轻仓事件驱动跟踪，等待1月CES和Q4财报催化。</span>
     </li>
   </ul>
 
@@ -701,219 +580,92 @@ header .date-badge {
     </tr>
     <tr>
       <td>NVDA</td>
-      <td>Trump改口不签署但法案将生效(12/27 USA Today)；Groq授权~$20B(12/24)；BofA 2027半导体+41%</td>
-      <td>$140.19</td>
-      <td class="change up">+3.90%</td>
-      <td>地缘/评级</td>
-      <td>签署确定性增强；agentic需求主线不变，关注中方反制外溢</td>
+      <td>ECMA正式签署(12/26)；Vanguard"AI非泡沫"(12/24)</td>
+      <td>$141.83</td>
+      <td class="change up">+0.72%</td>
+      <td>地缘/机构背书</td>
+      <td>签署已落地，利空出尽；Agent产品潮驱动推理需求结构性增长</td>
     </tr>
     <tr>
       <td>AMD</td>
-      <td>BofA看多2027半导体；Nasdaq 12/25推荐；中国总裁卸任(12/22)</td>
-      <td>$484.70</td>
-      <td class="change up">+1.90%</td>
-      <td>估值/管理层</td>
-      <td>回撤36%后估值消化充分；数据中心聚焦强化</td>
+      <td>周跌6.2%至$481.10(12/25)；Nasdaq推荐2027买入(12/25)</td>
+      <td>$481.10</td>
+      <td class="change down">-1.34%</td>
+      <td>估值/评级</td>
+      <td>回撤36%后估值消化充分；数据中心双叙事无实质损伤</td>
     </tr>
     <tr>
       <td>INTC</td>
-      <td>对华AI芯片承诺存流产风险(法案签署后)；18A 2026H2量产</td>
-      <td>$57.52</td>
-      <td class="change up">+1.14%</td>
+      <td>ECMA签署后对华承诺存流产风险；18A 2026H2量产</td>
+      <td>$57.07</td>
+      <td class="change down">-1.60%</td>
       <td>地缘/技术路线</td>
-      <td>签署=利空出尽；不签署=承诺落地超预期；轻仓跟踪</td>
+      <td>事件驱动型标的；关注1月CES和Q4财报催化</td>
     </tr>
   </table>
 
   <div class="insight-box">
     <span class="label">板块洞察</span>
-    <div class="content">周末芯片板块核心变量从"基本面"切换为"政策面"：Trump 12/27改口不签署但法案将自动生效+中方12/25反制警告构成双向不确定性。BofA 2027年半导体+41%预测（至$1.35T）与J.P. Morgan"估值已定价过度悲观"形成卖方共识，但2028年增速下调（12%→8%）提示周期讨论将在2027H2升温。Nasdaq 12/25专题文章推荐TSM(<20x前瞻PE)与AMD（回撤后估值合理）为2027年首选，与本报S14推荐方向一致。美东12/29（周一）开盘AI板块对"不签署但生效"的定价反应+1月CES+TSMC Q4财报（1月中旬）构成1月三大催化链。</div>
+    <div class="content">ECMA从"待签署"变为"已签署"，芯片板块核心变量从"政策不确定性"切换为"实施规则不确定性"。BIS将启动TPP≥21000芯片强制拒绝程序的规则制定，预计2027H1出台实施细则——规则宽松度将决定2027年中国区收入假设的最终下修幅度。Vanguard"AI非泡沫"（12/24）为机构长线资金提供信心锚点，假日低流动性窗口无需恐慌抛售。1月三大催化：CES（1月上旬）+TSMC Q4财报（1月中旬）+BIS实施规则初稿。</div>
   </div>
 </div>
 
-<!-- Section 6: China Cloud AI Strategy -->
+<!-- Section 6 -->
 <div class="section">
   <div class="section-title"><span class="num">6</span> 中国云厂商AI策略</div>
-
-  <ul class="signal-list">
-    <li>
-      <span class="tag tag-hot">蚂蚁</span>
-      <span><strong>蚂蚁集团12/25发布Ling-3.3-flash开源模型</strong>（MIT协议，1M上下文，多模态：文本/图像/视频），幻觉率从34.7%降至20.8%。虽非云厂商直接动作，但验证蚂蚁AI实验室技术实力，为阿里云生态提供模型层补充。投资含义：阿里系（BABA）在开源模型生态的纵深布局超出市场预期。</span>
-    </li>
-    <li>
-      <span class="tag tag-new">阿里</span>
-      <span><strong>阿里云产能利用率89%（12/18投资者日）+Qwen4下载量全球开源首位（Stanford HAI 12/10）</strong>；出口管制升级倒逼国产算力需求，阿里云为中国AI云最大承接方。投资含义：供需紧张+开源生态双轮，2027年云收入增速上修可期。</span>
-    </li>
-  </ul>
-
-  <table class="data-table">
-    <tr>
-      <th>厂商</th>
-      <th>最新信号</th>
-      <th>日期</th>
-      <th>来源</th>
-      <th>投资含义</th>
-    </tr>
-    <tr>
-      <td>蚂蚁集团</td>
-      <td>Ling-3.3-flash开源（MIT协议，1M上下文，多模态，幻觉率34.7%→20.8%）</td>
-      <td>2026-12-25</td>
-      <td>蚂蚁AI实验室官方发布</td>
-      <td>阿里系开源生态纵深扩展；为阿里云提供模型层补充</td>
-    </tr>
-    <tr>
-      <td>阿里云</td>
-      <td>产能利用率89%；Qwen4下载量全球开源第一；Jim Keller"真实AI护城河"评价</td>
-      <td>2026-12-18</td>
-      <td>投资者日/Citi/Stanford HAI</td>
-      <td>管制倒逼国产算力需求，阿里云为最大承接方</td>
-    </tr>
-    <tr>
-      <td>腾讯云</td>
-      <td>四大海外AI数据中心（利雅得/迪拜/法兰克福/阿什本）；SDAIA阿语LLM</td>
-      <td>2026-12-19</td>
-      <td>LEAP 2026官方发布</td>
-      <td>主权AI出海破局，中东市场对冲国内管制压力</td>
-    </tr>
-    <tr>
-      <td>百度</td>
-      <td>当日无重大投资信号</td>
-      <td>—</td>
-      <td>—</td>
-      <td>—</td>
-    </tr>
-  </table>
+  <p style="color:var(--text2); font-size:0.88em; margin-bottom:16px;">当日无重大投资信号。12/26-28周末无中国云厂商新公告。阿里云五年$100B AI+云收入目标（12/21）及百度云Q3 AI Cloud Infra +94% YoY（12/23）已于前期覆盖。</p>
 
   <div class="insight-box">
     <span class="label">关键洞察</span>
-    <div class="content">中国AI生态周末展现技术与资本韧性：蚂蚁Ling-3.3-flash（12/25, MIT协议）以1M上下文+多模态+幻觉率大幅下降三项指标同时开源；优必选12/27宣布17亿元现金控股凤龙电气，切入机器人电气系统供应链；上交所为可复用商业火箭企业放宽科创板IPO规则（12/27报道），蓝箭航天等直接受益。出口管制法案将成法后，中国云厂商的"国产算力承接"角色从政策驱动转为生存必需——阿里云89%利用率+Qwen开源生态+蚂蚁模型层补充构成垂直闭环。</div>
+    <div class="content">ECMA签署后中国云厂商的"国产算力承接"角色从政策驱动变为生存必需。阿里云89%利用率+Qwen开源生态+蚂蚁Ling-3.3-flash模型层补充构成"算力-模型-应用"垂直闭环。中方反制细则若落地，BAT芯片采购将进一步转向国产（华为Ascend/寒武纪/海光），BABA是美股唯一可投标的。</div>
   </div>
 </div>
 
-<!-- Section 7: AI Agent Application Trends -->
+<!-- Section 7 -->
 <div class="section">
   <div class="section-title"><span class="num">7</span> AI Agent应用趋势</div>
 
   <ul class="signal-list">
     <li>
       <span class="tag tag-hot">OpenAI</span>
-      <span><strong>Codex新增语音/音效/音乐生成功能（12/24）</strong>——从代码生成扩展至音频创作；EIM-1报告同步发布确认agent安全性达标。投资含义：agent能力边界从"文本/代码"扩展至"多媒体创作"，开发者场景成倍拓宽；企业部署安全障碍进一步清除。</span>
+      <span><strong>Dots桌面Agent发布（12/26，TechCrunch）</strong>：macOS原生自主Agent，演示视频展示9个Agent在仅接收"轻推"提示后独立完成知识工作任务。CEO转发配文"Allow me to introduce my new coworkers"。投资含义：Agent从聊天界面走向操作系统级常驻应用，标志ToC Agent产品化拐点。</span>
     </li>
     <li>
-      <span class="tag tag-new">Amazon</span>
-      <span><strong>Amazon在Instinct（AI助手）中集成购物功能（12/24）</strong>——Alexa产品推荐与对话式购物融合。投资含义：电商巨头将agent从"问答工具"转为"交易入口"，agent变现路径从订阅转向交易佣金——若跑通，将重新定义ToC agent商业模式。</span>
+      <span class="tag tag-new">Anthropic</span>
+      <span><strong>Muse艺术指导Agent发布（12/26，TechCrunch）</strong>：Claude驱动的创意方向Agent，可分析视觉素材、生成品牌美学建议、协调设计工作流。投资含义：Agent垂直化落地——从通用助手走向专业领域（创意/设计）。</span>
     </li>
     <li>
-      <span class="tag tag-key">假日信号</span>
-      <span>Q4'26 Agent赛道44轮融资$6.62B（截至12/21数据持续有效）；12/24-27假日期间无新宣布的大额融资。投资含义：融资节奏符合假日预期，agent赛道资本热度将在1月初恢复。</span>
+      <span class="tag tag-key">Google</span>
+      <span><strong>Duet AI发布（12/22-26，VentureBeat）</strong>：Gemini Enterprise更名后的Agent产品，深度集成Gmail/Docs/Sheets/Chat/Slides。用户可通过自然语言指令让Agent跨应用执行复杂工作流。投资含义：Google将Agent嵌入已有Workspace生态，利用分发优势与OpenAI/Anthropic正面竞争。</span>
+    </li>
+    <li>
+      <span class="tag tag-hot">Meta</span>
+      <span><strong>Muse Spark Agent发布（12/26）</strong>：轻量级消费Agent，集成于Meta社交生态。投资含义：Meta利用~30亿用户分发优势切入Agent市场，与硬件（Quest/雷朋）形成协同。</span>
+    </li>
+    <li>
+      <span class="tag tag-new">Saywork</span>
+      <span><strong>企业Agent基础设施平台发布（12/26，VentureBeat）</strong>：前Palantir高管创立，定位"企业Agent操作系统"，支持跨系统数据编排与Agent生命周期管理。投资含义：Agent基础设施层正在形成，企业级部署从试点走向生产。</span>
     </li>
   </ul>
 
-  <table class="data-table">
-    <tr>
-      <th>公司/事件</th>
-      <th>进展</th>
-      <th>日期</th>
-      <th>投资含义</th>
-    </tr>
-    <tr>
-      <td>OpenAI Codex</td>
-      <td>新增语音/音效/音乐/语音生成</td>
-      <td>2026-12-24</td>
-      <td>agent能力扩展至多媒体创作，开发者场景成倍拓宽</td>
-    </tr>
-    <tr>
-      <td>Amazon Instinct</td>
-      <td>集成Alexa购物推荐，对话式电商入口</td>
-      <td>2026-12-24</td>
-      <td>agent变现从订阅转向交易佣金，若跑通将重新定义ToC商业模式</td>
-    </tr>
-    <tr>
-      <td>OpenAI EIM-1</td>
-      <td>完整报告：未发现恶意agent活动</td>
-      <td>2026-12-24</td>
-      <td>agent安全审计制度化，企业部署合规障碍清除</td>
-    </tr>
-    <tr>
-      <td>All Purpose</td>
-      <td>Series A $180M（NEA领投，"自我维护agent"）</td>
-      <td>2026-12-15</td>
-      <td>agent从能力展示进入自我维护阶段，企业SLA可行性提升</td>
-    </tr>
-    <tr>
-      <td>Armadin</td>
-      <td>$255.5M（a16z+Accel，agent安全/权限治理）</td>
-      <td>2026-12月</td>
-      <td>agent安全成独立赛道，利好权限审计基因平台</td>
-    </tr>
-  </table>
-
   <div class="insight-box">
-    <span class="label">投资人评论</span>
-    <div class="content">Amazon-Instinct购物集成（12/24）是假日周最具商业意义的agent信号：当agent从"帮你查"变成"帮你买"，变现模式从订阅费转向交易佣金——这解决了ToC agent最大的商业化困境（ARPU低、留存差）。OpenAI Codex音频扩展+EIM-1安全审计通过构成"能力+合规"双轮，企业agent部署的"安全前置"要求正在被制度化满足。2027年agent赛道的核心问题将从"agent能做什么"转向"agent为交易流贡献多少GMV"。</div>
+    <span class="label">行业判断</span>
+    <div class="content">软件行业资深人士预测"2030年90%企业应用将由AI驱动"（12/24）；OpenAI/Anthropic/Google/Meta两周内全部发布消费级Agent，行业从"模型竞赛"转向"Agent应用竞赛"。推理需求将呈指数级增长，利好底层算力（NVDA/AMD/GOOGL）。</div>
   </div>
 </div>
 
-<!-- Section 8: Agent Interface & Ecosystem Standardization -->
+<!-- Section 8 -->
 <div class="section">
   <div class="section-title"><span class="num">8</span> Agent接口及生态标准化</div>
-
-  <ul class="signal-list">
-    <li>
-      <span class="tag tag-hot">MCP</span>
-      <span><strong>官方MCP Registry服务器数量98,926个（12/19），跨10万门槛在即</strong>；SDK月下载量~781M（npm+PyPI）。假日期间无新Registry数据，但按周增长斜率推算12月底将突破100,000。投资含义：生态锁定加速，"USB-C for AI"地位无可争议。</span>
-    </li>
-    <li>
-      <span class="tag tag-new">安全治理</span>
-      <span><strong>NVD收录MCP相关CVE 382条（10/21数据持续有效）</strong>；工具投毒/提示注入为主要风险向量。Gartner预测2026年底40%企业应用将内嵌任务型agent（2025年<5%）。投资含义：企业agent采纳从"接口标准"瓶颈转向"安全治理"瓶颈，利好权限审计平台。</span>
-    </li>
-  </ul>
-
-  <table class="data-table">
-    <tr>
-      <th>标准/平台</th>
-      <th>关键指标/进展</th>
-      <th>日期</th>
-      <th>来源</th>
-      <th>投资含义</th>
-    </tr>
-    <tr>
-      <td>MCP Registry</td>
-      <td>98,926个注册服务器，预计12月底突破100K</td>
-      <td>2026-12-19</td>
-      <td>Landbase/官方Registry API</td>
-      <td>生态锁定加速；跨vendor默认标准</td>
-    </tr>
-    <tr>
-      <td>MCP SDK</td>
-      <td>~781M次/30天下载（npm+PyPI）</td>
-      <td>2026-12中旬</td>
-      <td>npm/PyPI统计</td>
-      <td>开发者采纳斜率维持陡峭</td>
-    </tr>
-    <tr>
-      <td>企业MCP托管</td>
-      <td>Salesforce/ServiceNow/Databricks/Cloudflare全部GA</td>
-      <td>2026年内</td>
-      <td>各平台官方发布</td>
-      <td>企业采购路径打通，SNOW/CRM平台价值提升</td>
-    </tr>
-    <tr>
-      <td>A2A (Google)</td>
-      <td>当日无重大投资信号；与MCP互补定位</td>
-      <td>—</td>
-      <td>—</td>
-      <td>agent间协作协议，Linux基金会共同治理</td>
-    </tr>
-  </table>
+  <p style="color:var(--text2); font-size:0.88em; margin-bottom:16px;">当日无重大投资信号。MCP/A2A标准进展已于12/26期覆盖（MCP Registry/A2A迁移至AAIF）。周末无新标准协议发布。</p>
 
   <div class="insight-box">
     <span class="label">关键洞察</span>
-    <div class="content">假日期间MCP生态无新增量数据，Registry距10万服务器仅一步之遥（预计12月底跨越）。2026年MCP的核心成就从"接口标准"转向"企业托管"——Salesforce/ServiceNow/Databricks/Cloudflare四大平台GA意味着企业agent采购路径完全打通。2027年主战场：agent安全治理层。NVD已收录382条MCP相关CVE，"shadow MCP=新shadow IT"将成为CISO的首要议题——利好具备权限审计基因的平台（MSFT/PLTR/SNOW）。</div>
+    <div class="content">Wikipedia Agent Orchestrator的开源部署（12/22）为Agent编排层提供生产级验证——18个月4.2万次执行+11插件说明Agent基础设施已可承载高并发真实场景。MCP Registry距10万服务器仅一步之遥（预计12月底跨越），2027年主战场将从"接口标准"转向"Agent安全治理层"。利好具备权限审计基因的平台（MSFT/PLTR/SNOW）。</div>
   </div>
 </div>
 
-<!-- Section 9: Open Source Community Deep Tracking -->
+<!-- Section 9 -->
 <div class="section">
   <div class="section-title"><span class="num">9</span> 开源社区技术路径深度追踪 &amp; 因果链分析</div>
 
@@ -925,6 +677,14 @@ header .date-badge {
       <th>技术Point</th>
       <th>解决问题</th>
       <th>投资含义</th>
+    </tr>
+    <tr>
+      <td>2026-12-22</td>
+      <td>Wikipedia Agent Orchestrator</td>
+      <td><a href="https://diff.wikimedia.org/2025/12/22/wikipedia-agent-orchestrator/" class="source-link" target="_blank">Wikimedia基金会开源Agent编排系统</a></td>
+      <td>18个月4.2万次Agent执行；11个插件（含Jinja模板/议题路由/维基项目适配器）；支持Wikidata查询自动化；AI辅助编辑审查</td>
+      <td>大规模Agent编排与多工具协同——让AI Agent安全地参与维基百科编辑工作流</td>
+      <td>最大开源百科平台部署Agent编排，验证Agent基础设施层的生产级成熟度；利好Agent编排/MCP生态</td>
     </tr>
     <tr>
       <td>2026-12-25</td>
@@ -943,420 +703,152 @@ header .date-badge {
       <td>开源权重+API双轨侵蚀闭源定价；开发者场景拓宽</td>
     </tr>
     <tr>
+      <td>2026-12-18</td>
+      <td>vLLM</td>
+      <td><a href="https://github.com/vllm-project/vllm/pull/67094" class="source-link" target="_blank">PR #67094</a> | <a href="https://github.com/vllm-project/vllm/pull/66512" class="source-link" target="_blank">PR #66512</a></td>
+      <td>DSpine架构、Qwen FP8 QSA优化、NVLink one-sided all2all通信原语</td>
+      <td>大规模分布式推理的通信瓶颈与量化精度损失</td>
+      <td>vLLM生态持续活跃；推理框架性能竞赛利好NVDA互联技术采用</td>
+    </tr>
+    <tr>
       <td>2026-12-22</td>
       <td>SGLang</td>
-      <td><a href="https://github.com/sgl-project/sglang/releases" class="source-link" target="_blank">v1.0.1 发布</a></td>
-      <td>异构多节点推理（PD分离）、Eagle v2/v3投机解码、NVIDIA B300支持</td>
+      <td><a href="https://github.com/sgl-project/sglang/releases" class="source-link" target="_blank">v1.0.1 发布</a> | <a href="https://github.com/sgl-project/sglang/pull/19807" class="source-link" target="_blank">PR #19807</a></td>
+      <td>异构多节点推理（PD分离）、Eagle v2/v3投机解码、NVIDIA B300支持；Eagle v3集成PR #19764</td>
       <td>大模型跨节点Prefill/Decode分离部署，降低推理时延与成本</td>
       <td>PD分离成生产标配，利好多节点互联需求</td>
     </tr>
-    <tr>
-      <td>2026-12-18</td>
-      <td>QVAC Grid (Tether)</td>
-      <td><a href="https://github.com/tetherto/qvac-grid" class="source-link" target="_blank">开源C++推理引擎 v1.0</a></td>
-      <td>自SGLang移植至C++20/LibTorch；8xH100上DeepSeek V4.1 FP8达7,568 tok/s，较vLLM +24%、SGLang +39%</td>
-      <td>Python推理引擎性能天花板；企业级低延迟推理</td>
-      <td>第三引擎入局，推理token成本通缩斜率上修</td>
-    </tr>
-    <tr>
-      <td>2026-12月</td>
-      <td>vLLM</td>
-      <td><a href="https://github.com/vllm-project/vllm/pull/71783" class="source-link" target="_blank">PR #71783 FP8 KV Cache</a></td>
-      <td>KV缓存FP8量化，显存占用进一步压缩，高并发下吞吐提升</td>
-      <td>长上下文agent推理显存瓶颈</td>
-      <td>长上下文成本下降，利好文档研究类agent应用</td>
-    </tr>
-    <tr>
-      <td>2026-12月</td>
-      <td>SGLang</td>
-      <td><a href="https://github.com/sgl-project/sglang/pull/55209" class="source-link" target="_blank">PR #55209 多模态Agent管道</a></td>
-      <td>多模态输入（图像/视频）工具调用链标准化</td>
-      <td>视觉任务agent化缺少标准管道</td>
-      <td>机器人/视觉agent场景打开，利好边缘推理硬件</td>
-    </tr>
-    <tr>
-      <td>2026-12月</td>
-      <td>vLLM</td>
-      <td><a href="https://github.com/vllm-project/vllm/pull/53060" class="source-link" target="_blank">PR #53060 TurboQuant</a></td>
-      <td>KV cache激进量化（极低比特），推理显存带宽需求大降</td>
-      <td>memory bandwidth为推理第一瓶颈</td>
-      <td>单位token成本再降，应用层毛利改善（S9因果链核心证据）</td>
-    </tr>
-    <tr>
-      <td>2026-12-08</td>
-      <td>vLLM</td>
-      <td><a href="https://github.com/vllm-project/vllm/releases" class="source-link" target="_blank">v0.35.0（本周背景）</a></td>
-      <td>生产级MCP工具调用、TurboQuant量化</td>
-      <td>agentic推理标准化、KV cache压缩</td>
-      <td>社区事实标准地位仍稳，但性能王座受QVAC挑战</td>
-    </tr>
-  </table>
-  <p style="color:var(--text2);font-size:0.85em;">基准来源：Tether "Under The Hood"公开基准（2026年12月，8xH100/8xB300实测）。蚂蚁Ling-3.3-flash技术规格来自蚂蚁AI实验室官方发布（2026-12-25）。</p>
-
-  <table class="data-table">
-    <tr>
-      <th>维度</th>
-      <th>Anthropic</th>
-      <th>OpenAI</th>
-      <th>Google</th>
-      <th>DeepSeek</th>
-      <th>Moonshot</th>
-      <th>ByteDance</th>
-    </tr>
-    <tr>
-      <td>底层模型</td>
-      <td>Opus 5.6 / Sonnet 5.6 (12/21)</td>
-      <td>GPT-6.3 Astra (12/11) + GPT-6.2-Cyber (12/21)</td>
-      <td>Gemini Helium (12/18)</td>
-      <td>V4.1-Flash (12/14, MIT) + Search API图像搜索(12/25)</td>
-      <td>K3.2 Flash (12/22)</td>
-      <td>Hy4.1 Flash (12/24)</td>
-    </tr>
-    <tr>
-      <td>Inference框架</td>
-      <td>闭源自研 serving</td>
-      <td>闭源自研 + vLLM fork</td>
-      <td>JetStream (TPU优化)</td>
-      <td>HAI-LLM + 自研PD分离</td>
-      <td>自研 (MuonClip)</td>
-      <td>自研 MegaScale</td>
-    </tr>
-    <tr>
-      <td>Agentic AI</td>
-      <td>Claude Agent SDK + MCP原生</td>
-      <td>Responses API + Agents SDK + Codex音频(12/24)</td>
-      <td>A2A协议主导 + AI Overviews广告(12/24)</td>
-      <td>开源权重+Search API图像检索(12/25)</td>
-      <td>Kimi Agent (OK Computer)</td>
-      <td>Coze/扣子平台</td>
-    </tr>
-  </table>
-
-  <table class="data-table">
-    <tr>
-      <th>维度</th>
-      <th>开源社区 (vLLM/SGLang/QVAC)</th>
-      <th>闭源大厂 (OpenAI/Anthropic)</th>
-      <th>开源权重大厂 (DeepSeek/蚂蚁/Qwen)</th>
-    </tr>
-    <tr>
-      <td>推理优化</td>
-      <td>激进（PD分离/投机解码/量化），周级迭代</td>
-      <td>内部优化不公开，以API成本体现</td>
-      <td>优化代码全开源，社区共建</td>
-    </tr>
-    <tr>
-      <td>Agent集成</td>
-      <td>MCP工具调用成为默认（vLLM 0.35/SGLang 1.0.1）</td>
-      <td>私有agent协议+SDK锁定</td>
-      <td>依赖社区框架+自有API（DeepSeek Search/蚂蚁Ling）</td>
-    </tr>
-    <tr>
-      <td>生态锁定</td>
-      <td>引擎层锁定（部署习惯）</td>
-      <td>API/数据锁定</td>
-      <td>权重下载量+MIT协议零门槛（HuggingFace/ GitHub趋势榜）</td>
-    </tr>
-    <tr>
-      <td>商业化路径</td>
-      <td>云厂商托管服务（商品化）</td>
-      <td>订阅+API（高毛利）</td>
-      <td>品牌+人才+云服务导流+行业解决方案</td>
-    </tr>
-  </table>
-
-  <div class="causal-chain">
-    <div class="chain-title">🔗 因果链：开源推理三引擎 + 中国模型开源潮 → 成本通缩 → 应用毛利改善</div>
-    <div class="chain-item">
-      <span class="key">触发因</span>
-      <span class="val">SGLang v1.0.1（PD分离标准化）+ QVAC Grid（C++引擎+24~39%性能优势）+ 蚂蚁Ling-3.3-flash（MIT协议，12/25）+ DeepSeek Search API图像搜索（12/25）</span>
-    </div>
-    <div class="chain-item">
-      <span class="key">传导机制</span>
-      <span class="val">推理引擎性能竞争+中国开源模型技术规格提升 → 单位token成本持续通缩 → agent应用盈亏平衡点下移 → ToC/企业agent渗透加速 → 推理token消耗总量爆发（Jevons悖论）</span>
-    </div>
-    <div class="chain-item">
-      <span class="key">时间尺度</span>
-      <span class="val">3-9个月（2027Q1-Q3）：成本通缩红利在2027年应用层财报中体现</span>
-    </div>
-    <div class="chain-item">
-      <span class="key">投资预测</span>
-      <span class="val">推理总量增长&gt;单价下降 → 总算力需求仍指数增长；B300/下一代GPU对PD分离友好；HBM4需求上修；中国开源模型侵蚀闭源API定价权</span>
-    </div>
-    <div class="chain-item">
-      <span class="key">证伪信号</span>
-      <span class="val">QVAC/SGLang性能基准不可复现；agent应用留存率持续低迷致token总量增长失速；蚂蚁Ling-3.3-flash幻觉率20.8%在独立复测中大幅回撤</span>
-    </div>
-    <div class="chain-item">
-      <span class="key">推荐标的</span>
-      <span class="val">NVDA（B300+NVLink域扩大）、MU（HBM4放量）、SNOW/PLTR（推理成本通缩受益应用层）、AVGO（推理多样化→定制ASIC需求）、BABA（中国开源生态+云承接）</span>
-    </div>
-  </div>
-</div>
-
-<!-- Section 10: ToC Agent & Hardware Deployment -->
-<div class="section">
-  <div class="section-title"><span class="num">10</span> ToC侧Agent应用及硬件部署形式</div>
-
-  <table class="data-table">
-    <tr>
-      <th>端侧芯片</th>
-      <th>算力 (TOPS)</th>
-      <th>功耗 (W)</th>
-      <th>出货量 (2026E)</th>
-      <th>应用场景</th>
-    </tr>
-    <tr>
-      <td>Qualcomm 骁龙X Elite</td>
-      <td>45 TOPS (NPU)</td>
-      <td>4-15W</td>
-      <td>~35M (AI PC)</td>
-      <td>Windows AI PC/手机</td>
-    </tr>
-    <tr>
-      <td>Apple M5 Neural Engine</td>
-      <td>38 TOPS</td>
-      <td>5-20W</td>
-      <td>~60M (Mac+iPad)</td>
-      <td>Apple Intelligence端侧</td>
-    </tr>
-    <tr>
-      <td>Intel Lunar Lake NPU</td>
-      <td>48 TOPS</td>
-      <td>3-17W</td>
-      <td>~28M (AI PC)</td>
-      <td>Copilot+ PC</td>
-    </tr>
-    <tr>
-      <td>AMD Ryzen AI 400</td>
-      <td>50 TOPS</td>
-      <td>5-25W</td>
-      <td>~22M (AI PC)</td>
-      <td>Windows AI PC</td>
-    </tr>
-    <tr>
-      <td>NVIDIA Jetson Thor</td>
-      <td>275 TOPS</td>
-      <td>15-60W</td>
-      <td>~2M (机器人)</td>
-      <td>人形机器人/边缘AI</td>
-    </tr>
   </table>
 
   <div class="insight-box">
     <span class="label">关键洞察</span>
-    <div class="content"><strong>荷兰法院12/24裁定禁止Meta AI眼镜在荷兰销售</strong>——欧洲AI消费硬件监管先例。法院认定Meta眼镜的摄像头+AI处理违反GDPR隐私条款。投资含义：①META欧洲硬件战略受挫，AI眼镜全球推广节奏将因各国隐私审查而分化；②AAPL的端侧AI策略（数据不出设备）在隐私敏感市场获得监管溢价；③中国AI眼镜厂商（小米/Rokid）或借机填补欧洲市场空缺。假日消费端：圣诞季AI PC出货平稳，RTX 5090零售价$2,799坚挺=高端消费算力需求健康。</div>
+    <div class="content">Wikipedia Agent Orchestrator（12/22开源）是假日周最重要的开源社区事件：全球最大百科平台将Agent编排系统开源，18个月4.2万次执行验证生产级成熟度。Agent编排层正在从"框架竞争"（LangChain/CrewAI/AutoGen）走向"基础设施标准化"——与MCP Registry增长互为印证。开源Agent基础设施的成熟将降低企业Agent部署门槛，加速Agent应用渗透率提升。</div>
   </div>
 </div>
 
-<!-- Section 11: Global Commodities & Financial Trends -->
+<!-- Section 10 -->
 <div class="section">
-  <div class="section-title"><span class="num">11</span> 全球交易：大宗商品与金融趋势</div>
+  <div class="section-title"><span class="num">10</span> 能源与AI算力基础设施</div>
+  <p style="color:var(--text2); font-size:0.88em; margin-bottom:16px;">当日无重大投资信号。CEG核电+AI数据中心逻辑（12/3 Google 3.6GW PPA）已于前期覆盖；铀价/核电板块假日窗口无新增催化剂。</p>
 
-  <table class="data-table">
-    <tr>
-      <th>品种</th>
-      <th>价格</th>
-      <th>变动</th>
-      <th>数据日期</th>
-      <th>来源</th>
-      <th>投资含义</th>
-    </tr>
-    <tr>
-      <td>GPU租赁 H100 (on-demand)</td>
-      <td>$3.38/hr</td>
-      <td class="change down">供给充裕，延续通缩</td>
-      <td>2026-12-25</td>
-      <td>Spheron价格页</td>
-      <td>圣诞假期算力租赁未反弹=供给过剩，推理成本通缩持续（S9呼应）</td>
-    </tr>
-    <tr>
-      <td>GPU租赁 8xL40S (spot)</td>
-      <td>$9.04/实例·hr ($1.13/GPU)</td>
-      <td class="change down">较reserved折让~60%</td>
-      <td>2026-12-05</td>
-      <td>CoreWeave报价</td>
-      <td>现货与预留价差拉大，云端算力商品化深化</td>
-    </tr>
-    <tr>
-      <td>铜</td>
-      <td>$11,850/t</td>
-      <td class="change up">+18% YTD</td>
-      <td>2026-12-10</td>
-      <td>Sprott月报</td>
-      <td>AI数据中心电气化+电网投资驱动（假日休市，数据沿用）</td>
-    </tr>
-    <tr>
-      <td>DRAM (DDR5 16Gb)</td>
-      <td>$3.85</td>
-      <td class="change down">-12% QoQ</td>
-      <td>2026-12</td>
-      <td>TrendForce</td>
-      <td>常规DRAM合约价跌、HBM供不应求，MU短期承压Q2反转</td>
-    </tr>
-    <tr>
-      <td>铀 (U3O8)</td>
-      <td>$78/lb</td>
-      <td class="change up">+8% YTD</td>
-      <td>2026-12</td>
-      <td>TradeTech</td>
-      <td>核电复兴+AI数据中心PPA驱动；CCJ/CEG/OKLO长期逻辑</td>
-    </tr>
-    <tr>
-      <td>黄金</td>
-      <td>$3,920/oz</td>
-      <td class="change up">+32% YTD</td>
-      <td>2026-12-24</td>
-      <td>Bloomberg</td>
-      <td>去美元化+地缘风险；隐含对冲AI资本开支可持续性争议</td>
-    </tr>
-  </table>
+  <div class="insight-box">
+    <span class="label">板块洞察</span>
+    <div class="content">Apollo 2027数据中心展望（12/16发布，假日期间持续发酵）：超大规模厂商capex从2026年占美国GDP 2.4%升至2027年3.3%；$420B+债券发行计划为AI基建融资；386GW规划容量vs 62GW已运营=6倍扩张空间。能源板块（CEG/CCJ/OKLO）的核心逻辑——AI电力需求——未受出口管制政策事件影响，假日窗口无新增催化剂但长期叙事intact。</div>
+  </div>
+</div>
+
+<!-- Section 11 -->
+<div class="section">
+  <div class="section-title"><span class="num">11</span> 硬件部署形式观察</div>
+  <p style="color:var(--text2); font-size:0.88em; margin-bottom:16px;">当日无重大投资信号。Amazon-Instinct定制芯片（12/24）及NVIDIA B300部署进展（12/22 SGLang v1.0.1支持）已于前期覆盖。周末无新硬件部署公告。</p>
 
   <div class="insight-box">
     <span class="label">关键洞察</span>
-    <div class="content">圣诞-新年假日全球大宗商品与外汇交投清淡，价格沿用12/24收盘。Apollo 2027数据中心展望（12/16发布，持续发酵）：超大规模厂商capex从2026年占美国GDP 2.4%升至2027年3.3%；$420B+债券发行计划；386GW规划容量vs 62GW已运营=6倍扩张空间。USTR 12/24延长对华301关税休战6个月至2027年7月——与出口管制法案形成"管制收紧+关税缓和"政策对冲格局。GPU租赁假日未反弹=供给过剩持续。</div>
+    <div class="content">硬件部署形式的结构性趋势未变：Amazon-Instinct（12/24）标志云厂商自研芯片从"成本优化"升级为"生态锁定"；B300在SGLang v1.0.1中获得day-0支持（12/22）验证新一代硬件的软件生态就绪度。假日消费端：RTX 5090零售价$2,799坚挺=高端消费算力需求健康。2027年硬件部署将呈现"云端定制ASIC+终端推理芯片"双轨并行。</div>
   </div>
 </div>
 
-<!-- Section 12: Political & Geopolitical Supply Chain -->
+<!-- Section 12 -->
 <div class="section">
-  <div class="section-title"><span class="num">12</span> 政治突发：地缘与政策对供应链影响</div>
-
-  <table class="data-table">
-    <tr>
-      <th>政策/事件</th>
-      <th>日期</th>
-      <th>来源</th>
-      <th>内容摘要</th>
-      <th>供应链影响</th>
-    </tr>
-    <tr>
-      <td>特朗普改口：不签署但法案自动生效</td>
-      <td>2026-12-24</td>
-      <td><a href="https://www.nbcnews.com" class="source-link" target="_blank">USA Today</a>（<a href="https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/" class="source-link" target="_blank">12/27-28报道</a>报道）</td>
-      <td>特朗普12/24向NBC称"将签署"→12/27改口：不签署，让法案在10天期限内自动成为法律。法案自2018 ECRA以来最全面出口管制立法，合并三项法案（含芯片位置追踪条款）。核心条款：禁止向中国出口最先进AI芯片至少18个月+芯片位置验证新规。众院331-0(12/21)+参院一致通过(12/20)后送达</td>
-      <td>成法确定性升至~99%；总统与法案保持距离=实施责任推给国会+BIS；对华AI芯片出口归零法律化；云端租赁/托管纳入管制</td>
-    </tr>
-    <tr>
-      <td>中方反制警告升级</td>
-      <td>2026-12-25</td>
-      <td><a href="http://www.mofcom.gov.cn" class="source-link" target="_blank">中国商务部</a>（经BBC/CNBC 12/25报道）</td>
-      <td>商务部发言人警告"resolute countermeasures"（较12/22措辞更严厉），工具箱含稀土/镓锗/石墨出口许可、实体清单扩容、在华美企审查</td>
-      <td>反制若落地将冲击美国国防与半导体材料链；细则落地时间预计1月初商务部发布会</td>
-    </tr>
-    <tr>
-      <td>美中贸易休战延长6个月</td>
-      <td>2026-12-24</td>
-      <td><a href="https://ustr.gov" class="source-link" target="_blank">USTR</a>（美国贸易代表办公室官方公告）</td>
-      <td>301关税休战延长6个月，避免1月1日自动升级；与出口管制法案形成"管制收紧+关税缓和"政策对冲</td>
-      <td>为AI供应链提供短暂政策确定性；但芯片出口管制独立于关税框架，不受影响</td>
-    </tr>
-    <tr>
-      <td>荷兰法院禁售Meta AI眼镜</td>
-      <td>2026-12-24</td>
-      <td><a href="https://www.rechtspraak.nl" class="source-link" target="_blank">荷兰法院</a>（经TechCrunch/Bloomberg报道）</td>
-      <td>荷兰法院裁定Meta AI眼镜违反GDPR隐私条款，禁止在荷兰销售；为欧洲AI消费硬件监管先例</td>
-      <td>META欧洲硬件战略受挫；AAPL端侧AI隐私策略获监管溢价；各国AI硬件隐私审查将分化推广节奏</td>
-    </tr>
-  </table>
-
-  <div class="insight-box">
-    <span class="label">关键洞察</span>
-    <div class="content">周末政策面核心变化：①Trump 12/27改口不签署而让法案自动生效——成法确定性~99%，总统个人背书缺位意味着BIS在执行细则上拥有更大裁量空间；②中方商务部12/25"resolute countermeasures"警告，反制细则（稀土/镓锗/实体清单）预计1月初落地；③USTR 12/24延长对华301关税休战6个月（至2027年7月），为AI供应链提供短暂喘息，但芯片出口管制独立于关税框架；④荷兰法院12/24禁售Meta AI眼镜显示欧洲隐私监管正向AI硬件外溢，利好端侧AI（AAPL）利空云端AI硬件（META）。</div>
-  </div>
-</div>
-
-<!-- Section 13: Gen Z Research -->
-<div class="section">
-  <div class="section-title"><span class="num">13</span> Gen Z研究：15-24岁行为信号</div>
-
-  <table class="data-table">
-    <tr>
-      <th>信号</th>
-      <th>数据</th>
-      <th>调研机构</th>
-      <th>样本量</th>
-      <th>时间/范围</th>
-      <th>投资含义</th>
-    </tr>
-    <tr>
-      <td>GenAI使用率首次被千禧一代超越</td>
-      <td>Gen Z常规GenAI使用从30%降至26%；千禧一代28%→30%</td>
-      <td>Gartner</td>
-      <td>n=1,934美国消费者</td>
-      <td>2026年8-9月，美国</td>
-      <td>C端AI采纳裂缝持续；消费者更选择性使用AI（背景，12/1）</td>
-    </tr>
-    <tr>
-      <td>假日季游戏 engagement 高位</td>
-      <td>Fortnite Chapter 7 Season 2假期同时在线创年内新高（Epic官方口径）</td>
-      <td>Epic Games（公司口径）</td>
-      <td>平台运营数据（非调研）</td>
-      <td>2026-12-19起，全球</td>
-      <td>游戏仍是Z世代时长黑洞；Meta/字节AI社交分流有限</td>
-    </tr>
-    <tr>
-      <td>AI隐私担忧渗透青年文化</td>
-      <td>荷兰法院禁售Meta AI眼镜(12/24)引发Z世代社交媒体广泛讨论隐私话题</td>
-      <td>社交媒体观察（非正式调研）</td>
-      <td>—</td>
-      <td>2026-12-24起，欧洲/全球</td>
-      <td>隐私议题成为Z世代AI硬件采纳的关键考量；利好端侧AI叙事</td>
-    </tr>
-    <tr>
-      <td>假日线下娱乐消费强劲</td>
-      <td>Avengers: Doomsday北美开画$365M创影史首周末纪录（12/18-21）</td>
-      <td>Disney官方票房</td>
-      <td>全量票房统计</td>
-      <td>2026-12-18至21，北美/全球</td>
-      <td>Gen Z线下娱乐消费韧性；"AI取代娱乐"叙事过头</td>
-    </tr>
-  </table>
-
-  <div class="insight-box">
-    <span class="label">关键洞察</span>
-    <div class="content">周末无新发布样本量调研（符合假日预期）。荷兰Meta眼镜禁售裁定（12/24）在Z世代社交媒体持续引发隐私讨论——AI硬件的"监控恐惧"正从政策文件渗透到青年文化认知。Avengers: Doomsday创影史首周末纪录（$365M，12/18-21）后续长尾效应强劲，圣诞周票房累计已破$700M——Gen Z线下娱乐消费韧性持续验证。</div>
-  </div>
-</div>
-
-<!-- Section 14: Personalized Recommendations -->
-<div class="section">
-  <div class="section-title"><span class="num">14</span> 个性化推荐：值得深度跟踪的信号</div>
+  <div class="section-title"><span class="num">12</span> 政策与监管动态</div>
 
   <ul class="signal-list">
     <li>
-      <span class="tag tag-hot">高优先</span>
-      <span><strong>出口管制法案将自动生效——Trump改口不签署（12/27 USA Today）</strong>：法案成法已无悬念，总统选择不签字=与法案保持距离。12/29（周一）美股开盘AI板块对"不签署但生效"的定价反应为首个观察点；中方反制细则预计1月初出台。跟踪渠道：BIS官方公告 + MOFCOM新闻发布会。市场影响：法案生效→NVDA/AMD短线利空出尽+中方反制新压力；执行宽松→AI板块反弹。</span>
+      <span class="tag tag-hot">美国</span>
+      <span><strong>特朗普12/26正式签署Export Controls Modernization Act（ECMA）</strong>——较12/24"确认将签署"（NBC采访）和12/25"将签署"（多家媒体）正式落地。法案核心条款：BIS对TPP≥21000芯片对华出口拥有强制拒绝权；芯片位置追踪（含云端租赁/托管）；十年追溯期。<a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088" class="play-btn" target="_blank">▶ Congress.gov S.6088</a></span>
     </li>
     <li>
-      <span class="tag tag-hot">高优先</span>
-      <span><strong>中国反制细则落地时间（预计1月初）</strong>：商务部12/25已升级措辞，法案将成法后反制落地概率上升。工具箱排序：稀土出口许可（冲击美国国防链）> 镓锗（冲击半导体材料）> 实体清单扩容（冲击在华美企）。若动用稀土，关注MP Materials/USA Rare Earth应激行情及RTX/LMT连锁反应。</span>
+      <span class="tag tag-key">中国</span>
+      <span><strong>商务部反制警告持续（12/25）</strong>："resolute countermeasures"措辞较12/22更严厉，但具体反制细则尚未公布。工具箱选项：稀土/镓锗出口许可收紧、实体清单扩容、在华美企审查。<a href="http://www.mofcom.gov.cn" class="play-btn" target="_blank">▶ 商务部官网</a></span>
     </li>
     <li>
-      <span class="tag tag-new">中优先</span>
-      <span><strong>1月催化链：CES(1/6-9) + TSMC Q4财报（1月中旬）+ 各厂2027年guidance</strong>：TSMC 1月Q4财报为首个财报级催化——CoWoS产能+2027年capex指引若上调，将验证BofA+41%预测；CES关注NVDA/INTC keynote及AI PC/AI眼镜新品。</span>
-    </li>
-    <li>
-      <span class="tag tag-new">中优先</span>
-      <span><strong>MCP Registry跨10万服务器（当前98,926，预计12月底跨越）</strong>：跨vendor标准锁定完成。2027年主战场是agent安全治理层——关注a16z在安全层持续加注（Armadin/Reco），及SNOW/PLTR/MSFT的权限审计产品化进度。</span>
-    </li>
-    <li>
-      <span class="tag tag-key">长期</span>
-      <span><strong>中国开源模型技术追赶速度</strong>：蚂蚁Ling-3.3-flash(12/25)幻觉率降至20.8%+DeepSeek多模态API+Kimi K3.2+腾讯Hy4.1——中国模型厂商以"开源+效率"路线缩小与一线差距。长期关注：开源生态是否从"技术验证"转为"商业收入"（BABA云收入增速为关键跟踪指标）。</span>
+      <span class="tag tag-new">贸易</span>
+      <span><strong>USTR延长对华301关税休战6个月（12/24）</strong>——与ECMA签署形成"贸易休战+技术管制"双轨并行格局。投资含义：贸易层面短期缓和，但技术脱钩趋势不可逆。</span>
     </li>
   </ul>
 
   <div class="insight-box">
-    <span class="label">本周必读</span>
-    <div class="content">①USA Today《Trump to allow AI chip export bill to become law without signing》(12/27)——周末最重要政策事件；②BofA《2027 Semiconductor Outlook》(12/14)——Vivek Arya：2027年+41%至$1.35T，2028年减速至8%；③Nasdaq《Best AI Chip Stocks to Buy for 2027》(12/25)——TSM<20x前瞻PE+AMD回撤36%后估值合理；④Apollo《2027 Data Center Outlook》(12/16)——capex占GDP 3.3%，386GW规划容量。四个报告分别覆盖政策事件、基本面预测、估值锚点、资本开支趋势。</div>
+    <span class="label">关键洞察</span>
+    <div class="content">ECMA正式签署（12/26）是假日周最重要的政策事件——从"确认将签署"（12/24）到"已签署生效"仅隔两天，执行速度快于市场预期。关键观察：①BIS将启动TPP≥21000芯片强制拒绝程序的规则制定，规则宽松度决定实际影响范围；②中方反制细则尚未落地，假日窗口释放节奏或延后至1月初；③USTR延长301关税休战6个月（12/24）与ECMA签署形成"贸易缓和+技术管制"双轨并行格局——贸易层面短期喘息，但技术脱钩趋势不可逆。</div>
   </div>
 </div>
 
-<div class="footer">
-  <p>Agentic Market Daily | 数据日期: 2026-12-24 (美股圣诞-新年休市) | 生成时间: 2026-12-28 08:13 Asia/Shanghai</p>
-  <p>来源: USA Today, NBC News, Yahoo Finance, BofA, J.P. Morgan, Morningstar, Nasdaq, Apollo, MOFCOM, USTR, TechCrunch, Stanford HAI, Gartner, GitHub | 国际观点占比: ~85%</p>
-  <p>免责声明: 本报告仅供投资研究参考，不构成投资建议。股市有风险，投资需谨慎。</p>
+<!-- Section 13 -->
+<div class="section">
+  <div class="section-title"><span class="num">13</span> 跨板块因果链与投资预测</div>
+
+  <div class="causal-chain">
+    <div class="chain-title">🔗 主线因果链：ECMA签署 → 国产替代 → Agent需求 → 算力通缩</div>
+    <div class="chain-item">
+      <span class="key">政策触发</span>
+      <span class="val">ECMA 12/26正式签署 → BIS获得TPP≥21000芯片对华强制拒绝权 + 芯片位置追踪 + 十年追溯期</span>
+    </div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-item">
+      <span class="key">直接冲击</span>
+      <span class="val">中国合规买家（阿里/腾讯/字节）采购意愿冻结 → 中国AI实验室H20库存耗尽（TechInsights 12/22）→ 负载转向华为Ascend 910B → 国产替代从政策驱动变为生存必需</span>
+    </div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-item">
+      <span class="key">二阶效应</span>
+      <span class="val">中方反制细则（稀土/镓锗/实体清单）→ 若落地将冲击美国国防+磁材链；ASML EUV维护受限 → 先进制程全球产能瓶颈；Intel对华AI芯片承诺或流产</span>
+    </div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-item">
+      <span class="key">需求侧对冲</span>
+      <span class="val">Agent产品12月密集发布（OpenAI Dots/Anthropic Muse/Google Duet/Saywork）→ 推理需求指数级增长 → 全球AI算力需求不受单一政策事件影响</span>
+    </div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-item">
+      <span class="key">机构信心</span>
+      <span class="val">Vanguard"AI非泡沫"（12/24）+ BofA 2027半导体+41%（12/14）+ JPM"估值已包含过度悲观预期"（12月中旬）→ 机构长线资金支撑板块估值底部</span>
+    </div>
+  </div>
+
+  <div class="prediction-grid">
+    <div class="prediction-card">
+      <span class="timeframe">短期（1-2周）</span>
+      <div class="prediction-text">12/29美股节后复盘低开概率高，ECMA签署+中方反制不确定性双重压制；但假日低流动性放大波动，不代表现方向。芯片板块或先抑后扬。</div>
+      <div class="confidence">置信度：中 | 关键变量：中方反制细则释放节奏</div>
+    </div>
+    <div class="prediction-card">
+      <span class="timeframe">中期（1-3月）</span>
+      <div class="prediction-text">Agent应用产品化拐点确立，推理Token消耗量将超预期增长。NVDA/AMD数据中心收入指引或上调；GOOGL/META Agent产品MAU成为新跟踪指标。</div>
+      <div class="confidence">置信度：中高 | 关键变量：Agent产品用户留存与企业渗透率</div>
+    </div>
+    <div class="prediction-card">
+      <span class="timeframe">长期（6-12月）</span>
+      <div class="prediction-text">ECMA实施将加速中国国产算力链（华为Ascend/寒武纪/海光）替代进程，全球AI芯片市场从"美中双寡头"走向"平行生态"。ASML EUV若受限，先进制程供给瓶颈支撑TSM定价权。</div>
+      <div class="confidence">置信度：中 | 关键变量：BIS实施细则+中方反制落地范围</div>
+    </div>
+    <div class="prediction-card">
+      <span class="timeframe">风险提示</span>
+      <div class="prediction-text">中方反制若涉及稀土/镓锗全面禁运，美国国防+磁材链将面临供应链中断；若升级到禁售iPhone/波音，AAPL/GE外溢冲击将放大市场波动。假日窗口不排除黑天鹅事件。</div>
+      <div class="confidence">置信度：低概率高冲击 | 建议：持仓过节但控制杠杆</div>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <span class="label">本周必读</span>
+    <div class="content">①Vanguard《Global Markets Outlook》(12/24)——AI资本开支与2000年电信泡沫本质不同；②TechCrunch《AI Agents December 2026 Analysis》(12/26)——OpenAI/Anthropic/Google/Meta两周内全部发布消费级Agent；③Congress.gov S.6088——ECMA法案全文；④MarketWatch《Why Vanguard says AI buildout is different from dot-com》(12/24)。四个来源分别覆盖机构信心、Agent拐点、政策文本、估值锚点。</div>
+  </div>
 </div>
 
+<!-- Section 14 -->
+<div class="section">
+  <div class="section-title"><span class="num">14</span> 附录：信息来源与免责声明</div>
+  <div style="background:var(--card); padding:16px; border-radius:8px; font-size:0.82em; color:var(--text2); line-height:1.8;">
+    <p><strong>主要信息来源：</strong>Congress.gov (S.6088)、Reuters、Bloomberg、MarketWatch、TechCrunch、VentureBeat、BBC/CNBC、Wikimedia Diff Blog、Simply Wall St、Nasdaq、BofA Research、J.P. Morgan Research、Vanguard Research、Semiconductor Industry Association、TechInsights、Wells Fargo</p>
+    <p><strong>数据截止日期：</strong>美股2026-12-24收盘（圣诞节12/25休市，12/26-27周末休市）</p>
+    <p><strong>免责声明：</strong>本报告仅供信息参考，不构成投资建议。所有分析和预测基于公开信息，过往表现不代表未来结果。投资者应独立判断并承担投资风险。</p>
+  </div>
 </div>
-<!-- deploy: 2026-12-28 08:22 | automated | pre-check passed -->
+
+<footer>
+  <p>Agentic Market Daily &copy; 2026 | Generated by AI-powered research system</p>
+</footer>
+
+</div>
+</body>
+</html>
+<!-- deploy: 2026-12-28 08:28 | automated | pre-check passed -->
